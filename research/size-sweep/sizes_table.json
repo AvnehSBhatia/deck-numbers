@@ -1,0 +1,109 @@
+{
+ "astra": {
+  "f1": 77.6,
+  "correct": 325,
+  "cpc": 0.00532,
+  "cpq": 0.0043225
+ },
+ "rows": [
+  {
+   "model": "Qwen3.5-0.8B",
+   "f1_all": 46.1,
+   "hotpot": 58.4,
+   "musique": 33.8,
+   "f1_400": 50.6,
+   "correct_400": 220,
+   "pct_astra": 65.2,
+   "wall": 28.6,
+   "qph": 251348,
+   "usd_per_correct": 1.28e-05,
+   "astra_x": 416,
+   "astra_x_per_q": 615
+  },
+  {
+   "model": "Qwen3.5-2B",
+   "f1_all": 54.3,
+   "hotpot": 70.2,
+   "musique": 38.4,
+   "f1_400": 59.1,
+   "correct_400": 251,
+   "pct_astra": 76.2,
+   "wall": 28.2,
+   "qph": 255752,
+   "usd_per_correct": 1.1e-05,
+   "astra_x": 482,
+   "astra_x_per_q": 624
+  },
+  {
+   "model": "Qwen3.5-4B",
+   "f1_all": 61.1,
+   "hotpot": 76.3,
+   "musique": 45.9,
+   "f1_400": 66.4,
+   "correct_400": 278,
+   "pct_astra": 85.6,
+   "wall": 45.6,
+   "qph": 157911,
+   "usd_per_correct": 1.61e-05,
+   "astra_x": 330,
+   "astra_x_per_q": 386
+  },
+  {
+   "model": "Qwen3.5-9B",
+   "f1_all": 66.4,
+   "hotpot": 80.2,
+   "musique": 52.5,
+   "f1_400": 69.4,
+   "correct_400": 294,
+   "pct_astra": 89.4,
+   "wall": 73.4,
+   "qph": 98141,
+   "usd_per_correct": 2.45e-05,
+   "astra_x": 217,
+   "astra_x_per_q": 240
+  },
+  {
+   "model": "Our-9B",
+   "f1_all": 66.0,
+   "hotpot": 79.8,
+   "musique": 52.2,
+   "f1_400": 70.0,
+   "correct_400": 295,
+   "pct_astra": 90.2,
+   "wall": 73.9,
+   "qph": 97475,
+   "usd_per_correct": 2.46e-05,
+   "astra_x": 216,
+   "astra_x_per_q": 238
+  },
+  {
+   "model": "Qwen3.5-35B-A3B-FP8",
+   "f1_all": 67.3,
+   "hotpot": 80.0,
+   "musique": 54.6,
+   "f1_400": 72.2,
+   "correct_400": 303,
+   "pct_astra": 93.0,
+   "wall": 47.9,
+   "qph": 150352,
+   "usd_per_correct": 1.55e-05,
+   "astra_x": 342,
+   "astra_x_per_q": 367
+  },
+  {
+   "model": "Qwen3.5-27B-FP8",
+   "f1_all": 68.8,
+   "hotpot": 80.0,
+   "musique": 57.6,
+   "f1_400": 71.6,
+   "correct_400": 298,
+   "pct_astra": 92.3,
+   "wall": 244.9,
+   "qph": 29397,
+   "usd_per_correct": 8.08e-05,
+   "astra_x": 66,
+   "astra_x_per_q": 72
+  }
+ ],
+ "cost_basis": "whole A100 80GB at $1.77/h for the wall time of all 2,000 questions; per correct on the 400 Astra questions uses their share (1/5) of the time"
+}

@@ -1,0 +1,20 @@
+[
+ {
+  "run": "oh_q4",
+  "model": "qwen/qwen4-35b-a3b",
+  "tasks": 102,
+  "scored": 102,
+  "solved": 12,
+  "awaiting_judge": 55,
+  "provider_dollars": 0.236,
+  "per_task": 0.00231,
+  "per_solved": 0.0197,
+  "cpu_dollars": 0.4813,
+  "mean_prompt_tokens": 225937,
+  "mean_completion_tokens": 6316,
+  "mean_seconds": 424.7,
+  "oneshot_accepted": 0,
+  "astra_ratio_per_task": 14.4,
+  "astra_ratio_per_solved": 4.4
+ }
+]

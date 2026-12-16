@@ -1,0 +1,32 @@
+{
+ "written_utc": "2026-12-08 02:50:56",
+ "basis": "Qwen3.5 0.8B, 2B, 4B, 9B on the 2,000 same-paragraph questions (same_docs.py, our endpoint's settings); F1 fitted against log10(parameters). Written before the 27B result existed.",
+ "fits": {
+  "all_2000": {
+   "line_all4": {
+    "slope_per_10x": 19.6,
+    "pred_27B": 76.4
+   },
+   "line_2B_9B": {
+    "slope_per_10x": 18.43,
+    "pred_27B": 75.6
+   },
+   "quadratic_all4": {
+    "pred_27B": 73.1
+   }
+  },
+  "astra_400": {
+   "line_all4": {
+    "slope_per_10x": 18.46,
+    "pred_27B": 79.7
+   },
+   "line_2B_9B": {
+    "slope_per_10x": 15.56,
+    "pred_27B": 77.6
+   },
+   "quadratic_all4": {
+    "pred_27B": 71.9
+   }
+  }
+ }
+}

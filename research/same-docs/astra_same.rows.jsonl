@@ -1,0 +1,400 @@
+{"set": "hotpotqa", "id": "5a8c7595554299585d9e36b6", "first": "United States ambassador to Ghana and Czechoslovakia, and Chief of Protocol of the United States.", "f1": 0.35294117647058826, "em": 0.0, "cost": 0.00361, "prompt_tokens": 236, "completion_tokens": 25, "seconds": 2.11}
+{"set": "hotpotqa", "id": "5a7625e8554299109176e66a", "first": "1865", "f1": 1.0, "em": 1.0, "cost": 0.00218, "prompt_tokens": 188, "completion_tokens": 6, "seconds": 1.58}
+{"set": "hotpotqa", "id": "5a774e9c55429972597f14f3", "first": "Larnelle Harris", "f1": 1.0, "em": 1.0, "cost": 0.00506, "prompt_tokens": 466, "completion_tokens": 8, "seconds": 1.59}
+{"set": "hotpotqa", "id": "5ae82ae555429952e35eaa71", "first": "Rawhide", "f1": 1.0, "em": 1.0, "cost": 0.00326, "prompt_tokens": 296, "completion_tokens": 6, "seconds": 2.1}
+{"set": "hotpotqa", "id": "5ab3d69255429969a97a81c9", "first": "USS Essex (CV-9)", "f1": 0.8, "em": 0.0, "cost": 0.00448, "prompt_tokens": 393, "completion_tokens": 11, "seconds": 2.45}
+{"set": "hotpotqa", "id": "5a90692f5542990a98493625", "first": "Suicide Kings", "f1": 1.0, "em": 1.0, "cost": 0.00338, "prompt_tokens": 303, "completion_tokens": 7, "seconds": 1.48}
+{"set": "hotpotqa", "id": "5a7ec61a55429934daa2fc5f", "first": "Yes", "f1": 1.0, "em": 1.0, "cost": 0.00244, "prompt_tokens": 219, "completion_tokens": 5, "seconds": 1.48}
+{"set": "hotpotqa", "id": "5ab67bd355429954757d32f2", "first": "New York Giants", "f1": 1.0, "em": 1.0, "cost": 0.00468, "prompt_tokens": 433, "completion_tokens": 7, "seconds": 1.39}
+{"set": "hotpotqa", "id": "5abe689a55429976d4830b16", "first": "French Open", "f1": 1.0, "em": 1.0, "cost": 0.0029, "prompt_tokens": 260, "completion_tokens": 6, "seconds": 1.45}
+{"set": "hotpotqa", "id": "5a8ac4085542992d82986f74", "first": "A Joseon Dynasty scholar who writes erotic novels and becomes the lover of the King's favorite concubine.", "f1": 0.13333333333333333, "em": 0.0, "cost": 0.00418, "prompt_tokens": 293, "completion_tokens": 25, "seconds": 2.35}
+{"set": "hotpotqa", "id": "5ac31066554299741d48a19d", "first": "Melbourne", "f1": 1.0, "em": 1.0, "cost": 0.00186, "prompt_tokens": 156, "completion_tokens": 6, "seconds": 1.63}
+{"set": "hotpotqa", "id": "5a80ecea55429938b6142254", "first": "Queen In-hyun's Man", "f1": 1.0, "em": 1.0, "cost": 0.00343, "prompt_tokens": 293, "completion_tokens": 10, "seconds": 1.09}
+{"set": "hotpotqa", "id": "5ae236da5542994d89d5b397", "first": "July 26, 1959", "f1": 1.0, "em": 1.0, "cost": 0.0031, "prompt_tokens": 255, "completion_tokens": 11, "seconds": 1.26}
+{"set": "hotpotqa", "id": "5a866e7e554299211dda2b29", "first": "Peer", "f1": 1.0, "em": 1.0, "cost": 0.00561, "prompt_tokens": 536, "completion_tokens": 5, "seconds": 1.61}
+{"set": "hotpotqa", "id": "5ae491155542995ad6573da3", "first": "June 6, 1959", "f1": 1.0, "em": 1.0, "cost": 0.00428, "prompt_tokens": 373, "completion_tokens": 11, "seconds": 1.26}
+{"set": "hotpotqa", "id": "5a8fa4d95542995b4424207b", "first": "Palm Springs International Airport", "f1": 0.3333333333333333, "em": 0.0, "cost": 0.00411, "prompt_tokens": 271, "completion_tokens": 28, "seconds": 2.48}
+{"set": "hotpotqa", "id": "5ae28b76554299495565daa8", "first": "Personal earnings, business income, and capital gains.", "f1": 0.7368421052631579, "em": 0.0, "cost": 0.00257, "prompt_tokens": 187, "completion_tokens": 14, "seconds": 1.3}
+{"set": "hotpotqa", "id": "5abd552555429933744ab776", "first": "PPG Paints Arena in Pittsburgh, Pennsylvania.", "f1": 0.6666666666666666, "em": 0.0, "cost": 0.00285, "prompt_tokens": 215, "completion_tokens": 14, "seconds": 1.51}
+{"set": "hotpotqa", "id": "5a817f6655429938b6142349", "first": "Tori Amos", "f1": 1.0, "em": 1.0, "cost": 0.00343, "prompt_tokens": 308, "completion_tokens": 7, "seconds": 1.3}
+{"set": "hotpotqa", "id": "5a7f392b55429934daa2fd26", "first": "Maccabi Tel Aviv", "f1": 0.8, "em": 0.0, "cost": 0.00271, "prompt_tokens": 226, "completion_tokens": 9, "seconds": 1.28}
+{"set": "hotpotqa", "id": "5ab576dc5542997d4ad1f13d", "first": "Carnatic music", "f1": 1.0, "em": 1.0, "cost": 0.00306, "prompt_tokens": 271, "completion_tokens": 7, "seconds": 1.45}
+{"set": "hotpotqa", "id": "5ab91f98554299753720f70d", "first": "Gangsta's Paradise", "f1": 1.0, "em": 1.0, "cost": 0.0027, "prompt_tokens": 230, "completion_tokens": 8, "seconds": 1.3}
+{"set": "hotpotqa", "id": "5ac3d4b6554299204fd21e93", "first": "Paper", "f1": 1.0, "em": 1.0, "cost": 0.00195, "prompt_tokens": 170, "completion_tokens": 5, "seconds": 1.61}
+{"set": "hotpotqa", "id": "5ae4585c5542996836b02c89", "first": "Live", "f1": 1.0, "em": 1.0, "cost": 0.00266, "prompt_tokens": 241, "completion_tokens": 5, "seconds": 1.61}
+{"set": "hotpotqa", "id": "5ae1319c55429920d5234301", "first": "An All-Colored Vaudeville Show", "f1": 1.0, "em": 1.0, "cost": 0.00335, "prompt_tokens": 275, "completion_tokens": 12, "seconds": 1.63}
+{"set": "hotpotqa", "id": "5abee41a5542993fe9a41d79", "first": "Dirt track racing", "f1": 1.0, "em": 1.0, "cost": 0.00358, "prompt_tokens": 318, "completion_tokens": 8, "seconds": 2.85}
+{"set": "hotpotqa", "id": "5ab38cdd5542992ade7c6de2", "first": "John Lennon", "f1": 1.0, "em": 1.0, "cost": 0.00357, "prompt_tokens": 327, "completion_tokens": 6, "seconds": 2.51}
+{"set": "hotpotqa", "id": "5ae5ffbb5542996de7b71ad4", "first": "Argentinian", "f1": 1.0, "em": 1.0, "cost": 0.00446, "prompt_tokens": 411, "completion_tokens": 7, "seconds": 2.51}
+{"set": "hotpotqa", "id": "5abcf17655429959677d6b5c", "first": "University of the District of Columbia", "f1": 0.0, "em": 0.0, "cost": 0.00446, "prompt_tokens": 301, "completion_tokens": 29, "seconds": 2.81}
+{"set": "hotpotqa", "id": "5ae528ed5542993aec5ec16e", "first": "Revengers Tragedy", "f1": 1.0, "em": 1.0, "cost": 0.00291, "prompt_tokens": 246, "completion_tokens": 9, "seconds": 1.61}
+{"set": "hotpotqa", "id": "5a7f3bcd55429930675136c3", "first": "Arthur Russell", "f1": 1.0, "em": 1.0, "cost": 0.00356, "prompt_tokens": 326, "completion_tokens": 6, "seconds": 1.89}
+{"set": "hotpotqa", "id": "5a89ab1355429946c8d6e996", "first": "Yes", "f1": 1.0, "em": 1.0, "cost": 0.00308, "prompt_tokens": 283, "completion_tokens": 5, "seconds": 1.79}
+{"set": "hotpotqa", "id": "5abd0b685542996583600501", "first": "Private", "f1": 1.0, "em": 1.0, "cost": 0.00239, "prompt_tokens": 214, "completion_tokens": 5, "seconds": 1.79}
+{"set": "hotpotqa", "id": "5aba9e545542994dbf019986", "first": "A Bug's Life", "f1": 1.0, "em": 1.0, "cost": 0.00317, "prompt_tokens": 277, "completion_tokens": 8, "seconds": 1.25}
+{"set": "hotpotqa", "id": "5a88e3cc5542997e5c09a6c2", "first": "Great Neck, New York", "f1": 0.5, "em": 0.0, "cost": 0.00245, "prompt_tokens": 200, "completion_tokens": 9, "seconds": 1.28}
+{"set": "hotpotqa", "id": "5a84807d554299123d8c2278", "first": "Philosophy professor and writer", "f1": 0.6666666666666666, "em": 0.0, "cost": 0.00312, "prompt_tokens": 262, "completion_tokens": 10, "seconds": 1.15}
+{"set": "hotpotqa", "id": "5aba6f3e55429955dce3ee21", "first": "Dragon TV", "f1": 1.0, "em": 1.0, "cost": 0.00412, "prompt_tokens": 272, "completion_tokens": 28, "seconds": 1.78}
+{"set": "hotpotqa", "id": "5ae00de055429906c02daab5", "first": "Philip K. Dick", "f1": 1.0, "em": 1.0, "cost": 0.00341, "prompt_tokens": 301, "completion_tokens": 8, "seconds": 1.29}
+{"set": "hotpotqa", "id": "5a802ff25542992bc0c4a6d2", "first": "Nanette Burstein", "f1": 1.0, "em": 1.0, "cost": 0.00217, "prompt_tokens": 177, "completion_tokens": 8, "seconds": 1.16}
+{"set": "hotpotqa", "id": "5a8bd9c95542997f31a41de2", "first": "University of Oxford", "f1": 1.0, "em": 1.0, "cost": 0.00311, "prompt_tokens": 276, "completion_tokens": 7, "seconds": 1.04}
+{"set": "hotpotqa", "id": "5ade8802554299728e26c72d", "first": "Rolex", "f1": 1.0, "em": 1.0, "cost": 0.00279, "prompt_tokens": 249, "completion_tokens": 6, "seconds": 1.27}
+{"set": "hotpotqa", "id": "5a75e62f5542992d0ec06013", "first": "Tropicana Casino & Resort Atlantic City", "f1": 0.75, "em": 0.0, "cost": 0.0043, "prompt_tokens": 370, "completion_tokens": 12, "seconds": 1.16}
+{"set": "hotpotqa", "id": "5ab71f7d554299110f219ab9", "first": "BBC Radio 1", "f1": 0.5, "em": 0.0, "cost": 0.00297, "prompt_tokens": 257, "completion_tokens": 8, "seconds": 1.13}
+{"set": "hotpotqa", "id": "5abb73425542996cc5e49ff5", "first": "SAVE", "f1": 1.0, "em": 1.0, "cost": 0.00298, "prompt_tokens": 273, "completion_tokens": 5, "seconds": 1.8}
+{"set": "hotpotqa", "id": "5ae7ee41554299540e5a56b0", "first": "2016", "f1": 1.0, "em": 1.0, "cost": 0.00259, "prompt_tokens": 229, "completion_tokens": 6, "seconds": 1.86}
+{"set": "hotpotqa", "id": "5ae690b055429908198fa622", "first": "Ellesmere Port", "f1": 1.0, "em": 1.0, "cost": 0.00238, "prompt_tokens": 198, "completion_tokens": 8, "seconds": 1.16}
+{"set": "hotpotqa", "id": "5adfa6c7554299025d62a326", "first": "10 June 1921", "f1": 1.0, "em": 1.0, "cost": 0.00227, "prompt_tokens": 182, "completion_tokens": 9, "seconds": 1.69}
+{"set": "hotpotqa", "id": "5ab762fb55429928e1fe3857", "first": "Norway", "f1": 1.0, "em": 1.0, "cost": 0.00271, "prompt_tokens": 241, "completion_tokens": 6, "seconds": 1.14}
+{"set": "hotpotqa", "id": "5ae608f2554299546bf83026", "first": "Appalachian Mountains", "f1": 1.0, "em": 1.0, "cost": 0.00254, "prompt_tokens": 214, "completion_tokens": 8, "seconds": 1.53}
+{"set": "hotpotqa", "id": "5a88a1e55542997e5c09a64d", "first": "Ericsson Stadium", "f1": 1.0, "em": 1.0, "cost": 0.00241, "prompt_tokens": 206, "completion_tokens": 7, "seconds": 1.11}
+{"set": "hotpotqa", "id": "5a8810485542997e5c09a590", "first": "Over 1.6 million passengers", "f1": 0.8571428571428571, "em": 0.0, "cost": 0.0028, "prompt_tokens": 225, "completion_tokens": 11, "seconds": 1.41}
+{"set": "hotpotqa", "id": "5ab972485542996be20204f6", "first": "1790", "f1": 1.0, "em": 1.0, "cost": 0.00382, "prompt_tokens": 352, "completion_tokens": 6, "seconds": 1.42}
+{"set": "hotpotqa", "id": "5ade99ad554299728e26c75d", "first": "Two or three acts", "f1": 1.0, "em": 1.0, "cost": 0.00457, "prompt_tokens": 417, "completion_tokens": 8, "seconds": 1.18}
+{"set": "hotpotqa", "id": "5ab3c470554299233954ffa1", "first": "Princes Park", "f1": 1.0, "em": 1.0, "cost": 0.00378, "prompt_tokens": 343, "completion_tokens": 7, "seconds": 1.32}
+{"set": "hotpotqa", "id": "5ab981555542996be2020532", "first": "Yes", "f1": 1.0, "em": 1.0, "cost": 0.00183, "prompt_tokens": 158, "completion_tokens": 5, "seconds": 3.21}
+{"set": "hotpotqa", "id": "5ab28c73554299340b525512", "first": "David Pajo", "f1": 1.0, "em": 1.0, "cost": 0.00397, "prompt_tokens": 362, "completion_tokens": 7, "seconds": 1.14}
+{"set": "hotpotqa", "id": "5ae54c085542992663a4f1c4", "first": "Western Eurasia, Argentina, South Africa, Australia, New Zealand, Canada, the United States, and Peru.", "f1": 0.6363636363636364, "em": 0.0, "cost": 0.00488, "prompt_tokens": 353, "completion_tokens": 27, "seconds": 1.36}
+{"set": "hotpotqa", "id": "5abd1b6e55429933744ab729", "first": "Zixing", "f1": 1.0, "em": 1.0, "cost": 0.00202, "prompt_tokens": 172, "completion_tokens": 6, "seconds": 1.59}
+{"set": "hotpotqa", "id": "5ae692e35542996d980e7c0e", "first": "11 November 1869", "f1": 1.0, "em": 1.0, "cost": 0.00346, "prompt_tokens": 301, "completion_tokens": 9, "seconds": 1.49}
+{"set": "hotpotqa", "id": "5ab529965542990594ba9d1e", "first": "The Atlantic Club Casino Hotel", "f1": 1.0, "em": 1.0, "cost": 0.0031, "prompt_tokens": 265, "completion_tokens": 9, "seconds": 1.36}
+{"set": "hotpotqa", "id": "5a747a9a55429929fddd8444", "first": "Paul Hindemith", "f1": 1.0, "em": 1.0, "cost": 0.00309, "prompt_tokens": 269, "completion_tokens": 8, "seconds": 1.59}
+{"set": "hotpotqa", "id": "5ab594545542997d4ad1f183", "first": "No", "f1": 1.0, "em": 1.0, "cost": 0.00324, "prompt_tokens": 299, "completion_tokens": 5, "seconds": 1.71}
+{"set": "hotpotqa", "id": "5a8389445542996488c2e450", "first": "Tennessee\u2013Tombigbee Waterway", "f1": 1.0, "em": 1.0, "cost": 0.00318, "prompt_tokens": 253, "completion_tokens": 13, "seconds": 1.46}
+{"set": "hotpotqa", "id": "5ac19b2c55429963665198b6", "first": "Timanfaya National Park", "f1": 1.0, "em": 1.0, "cost": 0.00266, "prompt_tokens": 221, "completion_tokens": 9, "seconds": 1.39}
+{"set": "hotpotqa", "id": "5ab865195542990e739ec8e3", "first": "AFC Walkington", "f1": 0.6666666666666666, "em": 0.0, "cost": 0.00297, "prompt_tokens": 257, "completion_tokens": 8, "seconds": 1.27}
+{"set": "hotpotqa", "id": "5abd83775542993062266cb7", "first": "The Snowman", "f1": 1.0, "em": 1.0, "cost": 0.00324, "prompt_tokens": 289, "completion_tokens": 7, "seconds": 1.34}
+{"set": "hotpotqa", "id": "5a7a8d2355429941d65f26a1", "first": "University of Kentucky", "f1": 1.0, "em": 1.0, "cost": 0.00296, "prompt_tokens": 261, "completion_tokens": 7, "seconds": 1.58}
+{"set": "hotpotqa", "id": "5ab9c7c355429939ce03dc17", "first": "Josephine Baker", "f1": 1.0, "em": 1.0, "cost": 0.00357, "prompt_tokens": 322, "completion_tokens": 7, "seconds": 1.29}
+{"set": "hotpotqa", "id": "5ade09945542997545bbbe2c", "first": "Len Wiseman", "f1": 1.0, "em": 1.0, "cost": 0.00323, "prompt_tokens": 288, "completion_tokens": 7, "seconds": 1.47}
+{"set": "hotpotqa", "id": "5ac2509755429951e9e68543", "first": "British", "f1": 1.0, "em": 1.0, "cost": 0.00203, "prompt_tokens": 178, "completion_tokens": 5, "seconds": 1.68}
+{"set": "hotpotqa", "id": "5a74ab6055429916b01641b9", "first": "Can't Stop", "f1": 1.0, "em": 1.0, "cost": 0.00306, "prompt_tokens": 276, "completion_tokens": 6, "seconds": 1.25}
+{"set": "hotpotqa", "id": "5ade007e5542997545bbbdf4", "first": "N.I.B.", "f1": 1.0, "em": 1.0, "cost": 0.0031, "prompt_tokens": 270, "completion_tokens": 8, "seconds": 2.04}
+{"set": "hotpotqa", "id": "5a78d35e55429974737f78c3", "first": "Bodyjar", "f1": 1.0, "em": 1.0, "cost": 0.00447, "prompt_tokens": 417, "completion_tokens": 6, "seconds": 1.68}
+{"set": "hotpotqa", "id": "5ab29ec6554299194fa93473", "first": "Spy Kids", "f1": 1.0, "em": 1.0, "cost": 0.00467, "prompt_tokens": 437, "completion_tokens": 6, "seconds": 1.59}
+{"set": "hotpotqa", "id": "5a8066d15542992097ad2fe8", "first": "Fran\u00e7ois Englert", "f1": 0.0, "em": 0.0, "cost": 0.00498, "prompt_tokens": 458, "completion_tokens": 8, "seconds": 1.18}
+{"set": "hotpotqa", "id": "5a881d2355429938390d3eeb", "first": "Love and Theft", "f1": 1.0, "em": 1.0, "cost": 0.00323, "prompt_tokens": 288, "completion_tokens": 7, "seconds": 1.29}
+{"set": "hotpotqa", "id": "5a77720255429967ab10517f", "first": "1985 and 1984, respectively.", "f1": 0.4, "em": 0.0, "cost": 0.00425, "prompt_tokens": 255, "completion_tokens": 34, "seconds": 2.88}
+{"set": "hotpotqa", "id": "5abbc4d255429931dba144fe", "first": "Weldenia", "f1": 1.0, "em": 1.0, "cost": 0.00238, "prompt_tokens": 203, "completion_tokens": 7, "seconds": 1.15}
+{"set": "hotpotqa", "id": "5ade66e1554299728e26c713", "first": "The 1970s and 1980s.", "f1": 1.0, "em": 1.0, "cost": 0.00455, "prompt_tokens": 380, "completion_tokens": 15, "seconds": 1.23}
+{"set": "hotpotqa", "id": "5ab9aab555429970cfb8eb65", "first": "United Healthcare", "f1": 1.0, "em": 1.0, "cost": 0.00305, "prompt_tokens": 275, "completion_tokens": 6, "seconds": 1.35}
+{"set": "hotpotqa", "id": "5a80ef1555429938b614225e", "first": "Deputy F\u00fchrer", "f1": 0.8, "em": 0.0, "cost": 0.00422, "prompt_tokens": 382, "completion_tokens": 8, "seconds": 1.99}
+{"set": "hotpotqa", "id": "5a76c98855429972597f13d0", "first": "Atlantic Ocean", "f1": 1.0, "em": 1.0, "cost": 0.00333, "prompt_tokens": 303, "completion_tokens": 6, "seconds": 1.13}
+{"set": "hotpotqa", "id": "5a7a3bed5542996c55b2dd45", "first": "Deftones", "f1": 1.0, "em": 1.0, "cost": 0.0034, "prompt_tokens": 305, "completion_tokens": 7, "seconds": 1.22}
+{"set": "hotpotqa", "id": "5ae14def55429901ffe4ae4a", "first": "Yes", "f1": 1.0, "em": 1.0, "cost": 0.00183, "prompt_tokens": 158, "completion_tokens": 5, "seconds": 1.35}
+{"set": "hotpotqa", "id": "5a86ec9f55429960ec39b6d7", "first": "Erodium", "f1": 1.0, "em": 1.0, "cost": 0.00266, "prompt_tokens": 231, "completion_tokens": 7, "seconds": 1.4}
+{"set": "hotpotqa", "id": "5a83c9445542992ef85e2360", "first": "Empire of Japan", "f1": 1.0, "em": 1.0, "cost": 0.00354, "prompt_tokens": 319, "completion_tokens": 7, "seconds": 1.41}
+{"set": "hotpotqa", "id": "5adddf5d5542997dc7907078", "first": "ESPN", "f1": 1.0, "em": 1.0, "cost": 0.00335, "prompt_tokens": 305, "completion_tokens": 6, "seconds": 1.52}
+{"set": "hotpotqa", "id": "5a83bfc8554299123d8c21a1", "first": "$26 billion", "f1": 1.0, "em": 1.0, "cost": 0.00317, "prompt_tokens": 282, "completion_tokens": 7, "seconds": 1.59}
+{"set": "hotpotqa", "id": "5ade2bce5542997c77aded96", "first": "Frank Borzage", "f1": 1.0, "em": 1.0, "cost": 0.0022, "prompt_tokens": 180, "completion_tokens": 8, "seconds": 1.79}
+{"set": "hotpotqa", "id": "5ae3d67f5542992f92d8238f", "first": "Louisiana Tech University", "f1": 0.8, "em": 0.0, "cost": 0.00302, "prompt_tokens": 262, "completion_tokens": 8, "seconds": 1.81}
+{"set": "hotpotqa", "id": "5adbe1b355429944faac23a0", "first": "Lydia Davis", "f1": 1.0, "em": 1.0, "cost": 0.00246, "prompt_tokens": 211, "completion_tokens": 7, "seconds": 1.83}
+{"set": "hotpotqa", "id": "5a87100655429960ec39b71e", "first": "Salman Rushdie", "f1": 1.0, "em": 1.0, "cost": 0.00322, "prompt_tokens": 282, "completion_tokens": 8, "seconds": 2.0}
+{"set": "hotpotqa", "id": "5ae7ae9a5542993210983ef2", "first": "Tainted Love", "f1": 1.0, "em": 1.0, "cost": 0.00494, "prompt_tokens": 459, "completion_tokens": 7, "seconds": 2.0}
+{"set": "hotpotqa", "id": "5a8af92c55429950cd6afc33", "first": "Bill Clinton", "f1": 1.0, "em": 1.0, "cost": 0.0028, "prompt_tokens": 250, "completion_tokens": 6, "seconds": 1.19}
+{"set": "hotpotqa", "id": "5ab941c2554299743d22ea88", "first": "C. J. Cherryh", "f1": 0.3333333333333333, "em": 0.0, "cost": 0.004, "prompt_tokens": 350, "completion_tokens": 10, "seconds": 1.27}
+{"set": "hotpotqa", "id": "5a7600275542994ccc91867a", "first": "The Vaudevillains", "f1": 1.0, "em": 1.0, "cost": 0.00222, "prompt_tokens": 177, "completion_tokens": 9, "seconds": 1.18}
+{"set": "hotpotqa", "id": "5ab9618f554299743d22eb28", "first": "Captain B.J. Hunnicutt", "f1": 1.0, "em": 1.0, "cost": 0.00247, "prompt_tokens": 187, "completion_tokens": 12, "seconds": 1.41}
+{"set": "hotpotqa", "id": "5a716c415542994082a3e827", "first": "Virgin Atlantic", "f1": 1.0, "em": 1.0, "cost": 0.00414, "prompt_tokens": 384, "completion_tokens": 6, "seconds": 1.17}
+{"set": "hotpotqa", "id": "5a8c03415542995e66a4752a", "first": "Grand Duke Konstantin Konstantinovich of Russia", "f1": 1.0, "em": 1.0, "cost": 0.00352, "prompt_tokens": 287, "completion_tokens": 13, "seconds": 1.24}
+{"set": "hotpotqa", "id": "5ac05c245542992a796dece5", "first": "Richard Rodgers", "f1": 0.8, "em": 0.0, "cost": 0.00296, "prompt_tokens": 266, "completion_tokens": 6, "seconds": 1.54}
+{"set": "hotpotqa", "id": "5ab30ebf554299753aec592c", "first": "The Dressmaker", "f1": 1.0, "em": 1.0, "cost": 0.00301, "prompt_tokens": 266, "completion_tokens": 7, "seconds": 1.3}
+{"set": "hotpotqa", "id": "5a7b1c6b55429931da12c9ca", "first": "Johnny Edwards", "f1": 0.6666666666666666, "em": 0.0, "cost": 0.00304, "prompt_tokens": 274, "completion_tokens": 6, "seconds": 1.32}
+{"set": "hotpotqa", "id": "5add7c455542990dbb2f7e5f", "first": "Coat lengths", "f1": 1.0, "em": 1.0, "cost": 0.00312, "prompt_tokens": 277, "completion_tokens": 7, "seconds": 1.46}
+{"set": "hotpotqa", "id": "5ae1f79f5542997283cd2302", "first": "Love Letter", "f1": 1.0, "em": 1.0, "cost": 0.00408, "prompt_tokens": 378, "completion_tokens": 6, "seconds": 1.29}
+{"set": "hotpotqa", "id": "5a7309a15542992359bc320c", "first": "Benny Andersson", "f1": 1.0, "em": 1.0, "cost": 0.00316, "prompt_tokens": 276, "completion_tokens": 8, "seconds": 1.49}
+{"set": "hotpotqa", "id": "5ac4d717554299076e296e0e", "first": "Harlem", "f1": 1.0, "em": 1.0, "cost": 0.00358, "prompt_tokens": 328, "completion_tokens": 6, "seconds": 1.26}
+{"set": "hotpotqa", "id": "5abc436f5542993a06baf8c3", "first": "Big 12 Conference", "f1": 0.8, "em": 0.0, "cost": 0.00306, "prompt_tokens": 266, "completion_tokens": 8, "seconds": 1.61}
+{"set": "hotpotqa", "id": "5a7b9a8a554299042af8f78d", "first": "White Horse", "f1": 1.0, "em": 1.0, "cost": 0.00342, "prompt_tokens": 312, "completion_tokens": 6, "seconds": 1.26}
+{"set": "hotpotqa", "id": "5a7d41425542997cc2c4743b", "first": "Boeing B-17 Flying Fortress", "f1": 0.8888888888888888, "em": 0.0, "cost": 0.00379, "prompt_tokens": 319, "completion_tokens": 12, "seconds": 1.26}
+{"set": "hotpotqa", "id": "5ae09b7055429906c02daae4", "first": "Through YouTube.", "f1": 0.6666666666666666, "em": 0.0, "cost": 0.00396, "prompt_tokens": 356, "completion_tokens": 8, "seconds": 1.24}
+{"set": "hotpotqa", "id": "5abde7ba5542991f6610609e", "first": "1 March 1979", "f1": 0.8571428571428571, "em": 0.0, "cost": 0.0044, "prompt_tokens": 270, "completion_tokens": 34, "seconds": 1.81}
+{"set": "hotpotqa", "id": "5add2eab5542992ae4cec4da", "first": "Hong Kong", "f1": 1.0, "em": 1.0, "cost": 0.00207, "prompt_tokens": 177, "completion_tokens": 6, "seconds": 1.61}
+{"set": "hotpotqa", "id": "5adf5fa65542993a75d264db", "first": "1963", "f1": 1.0, "em": 1.0, "cost": 0.00269, "prompt_tokens": 239, "completion_tokens": 6, "seconds": 1.43}
+{"set": "hotpotqa", "id": "5abae88c554299660624167e", "first": "Pantherinae", "f1": 1.0, "em": 1.0, "cost": 0.00297, "prompt_tokens": 257, "completion_tokens": 8, "seconds": 1.28}
+{"set": "hotpotqa", "id": "5a75495a5542996c70cfaed8", "first": "Rafael Palmeiro", "f1": 0.8, "em": 0.0, "cost": 0.00394, "prompt_tokens": 354, "completion_tokens": 8, "seconds": 1.12}
+{"set": "hotpotqa", "id": "5a8e0370554299068b959e2d", "first": "Orlando", "f1": 1.0, "em": 1.0, "cost": 0.00336, "prompt_tokens": 306, "completion_tokens": 6, "seconds": 1.67}
+{"set": "hotpotqa", "id": "5ac4f42b55429924173fb50d", "first": "Flaming beverage", "f1": 0.5, "em": 0.0, "cost": 0.00258, "prompt_tokens": 223, "completion_tokens": 7, "seconds": 1.27}
+{"set": "hotpotqa", "id": "5ac083b0554299294b21900d", "first": "Cocktail", "f1": 1.0, "em": 1.0, "cost": 0.00158, "prompt_tokens": 128, "completion_tokens": 6, "seconds": 2.33}
+{"set": "hotpotqa", "id": "5ab69f9a554299710c8d1ef8", "first": "Sir Arthur Conan Doyle", "f1": 1.0, "em": 1.0, "cost": 0.00232, "prompt_tokens": 192, "completion_tokens": 8, "seconds": 1.34}
+{"set": "hotpotqa", "id": "5a80ad19554299485f5986a8", "first": "Tommy Cannon", "f1": 1.0, "em": 1.0, "cost": 0.00345, "prompt_tokens": 310, "completion_tokens": 7, "seconds": 1.52}
+{"set": "hotpotqa", "id": "5ae1f48d554299234fd0436b", "first": "House of Borromeo", "f1": 1.0, "em": 1.0, "cost": 0.0027, "prompt_tokens": 225, "completion_tokens": 9, "seconds": 1.64}
+{"set": "hotpotqa", "id": "5a77a3a355429967ab105211", "first": "The Harpe brothers.", "f1": 1.0, "em": 1.0, "cost": 0.00363, "prompt_tokens": 318, "completion_tokens": 9, "seconds": 1.49}
+{"set": "hotpotqa", "id": "5ae791245542997b22f6a7a3", "first": "Life insurance", "f1": 1.0, "em": 1.0, "cost": 0.00391, "prompt_tokens": 361, "completion_tokens": 6, "seconds": 1.9}
+{"set": "hotpotqa", "id": "5a7c0dab5542997c3ec972d2", "first": "IFBB", "f1": 0.5, "em": 0.0, "cost": 0.00221, "prompt_tokens": 191, "completion_tokens": 6, "seconds": 1.63}
+{"set": "hotpotqa", "id": "5a8135cc55429903bc27b943", "first": "An anvil", "f1": 0.6666666666666666, "em": 0.0, "cost": 0.0033, "prompt_tokens": 295, "completion_tokens": 7, "seconds": 1.25}
+{"set": "hotpotqa", "id": "5a7607b6554299109176e619", "first": "Robert Noyce", "f1": 1.0, "em": 1.0, "cost": 0.00315, "prompt_tokens": 275, "completion_tokens": 8, "seconds": 1.46}
+{"set": "hotpotqa", "id": "5ab36c3f55429969a97a8146", "first": "Frank Matcham", "f1": 0.6666666666666666, "em": 0.0, "cost": 0.00257, "prompt_tokens": 222, "completion_tokens": 7, "seconds": 2.0}
+{"set": "hotpotqa", "id": "5ae031c455429924de1b7055", "first": "Six", "f1": 1.0, "em": 1.0, "cost": 0.00368, "prompt_tokens": 343, "completion_tokens": 5, "seconds": 1.12}
+{"set": "hotpotqa", "id": "5a7ba11d554299294a54aa39", "first": "Kj\u00f8benhavns Boldklub", "f1": 0.0, "em": 0.0, "cost": 0.00663, "prompt_tokens": 368, "completion_tokens": 59, "seconds": 3.26}
+{"set": "hotpotqa", "id": "5ae6e36155429908198fa6d3", "first": "Three", "f1": 1.0, "em": 1.0, "cost": 0.00214, "prompt_tokens": 189, "completion_tokens": 5, "seconds": 1.1}
+{"set": "hotpotqa", "id": "5adf33b35542993a75d26420", "first": "Tufts University", "f1": 1.0, "em": 1.0, "cost": 0.00283, "prompt_tokens": 248, "completion_tokens": 7, "seconds": 1.43}
+{"set": "hotpotqa", "id": "5a81d0515542990a1d231ed4", "first": "Paradise, Nevada", "f1": 0.5, "em": 0.0, "cost": 0.00209, "prompt_tokens": 169, "completion_tokens": 8, "seconds": 1.09}
+{"set": "hotpotqa", "id": "5a74f63e5542993748c89758", "first": "Don Bluth", "f1": 1.0, "em": 1.0, "cost": 0.00371, "prompt_tokens": 336, "completion_tokens": 7, "seconds": 1.53}
+{"set": "hotpotqa", "id": "5a7270395542992359bc30a8", "first": "The 1830s.", "f1": 0.6666666666666666, "em": 0.0, "cost": 0.00448, "prompt_tokens": 308, "completion_tokens": 28, "seconds": 2.2}
+{"set": "hotpotqa", "id": "5a771e0b55429966f1a36c75", "first": "Attorney General for England and Wales", "f1": 0.5, "em": 0.0, "cost": 0.00344, "prompt_tokens": 294, "completion_tokens": 10, "seconds": 1.27}
+{"set": "hotpotqa", "id": "5a7fcd9c5542992e7d278da9", "first": "Columbia Falls, Montana", "f1": 1.0, "em": 1.0, "cost": 0.00218, "prompt_tokens": 173, "completion_tokens": 9, "seconds": 1.19}
+{"set": "hotpotqa", "id": "5a845d735542996488c2e52e", "first": "Virginia", "f1": 1.0, "em": 1.0, "cost": 0.0024, "prompt_tokens": 215, "completion_tokens": 5, "seconds": 1.5}
+{"set": "hotpotqa", "id": "5ae30a4655429928c42395bb", "first": "KlingStubbins", "f1": 0.5, "em": 0.0, "cost": 0.00271, "prompt_tokens": 226, "completion_tokens": 9, "seconds": 1.27}
+{"set": "hotpotqa", "id": "5ab6c63755429953192ad38b", "first": "Germany", "f1": 0.0, "em": 0.0, "cost": 0.00493, "prompt_tokens": 468, "completion_tokens": 5, "seconds": 1.16}
+{"set": "hotpotqa", "id": "5ab707d65542991d32223761", "first": "Pennsylvania's 18th congressional district", "f1": 1.0, "em": 1.0, "cost": 0.00246, "prompt_tokens": 186, "completion_tokens": 12, "seconds": 1.07}
+{"set": "hotpotqa", "id": "5a7c25895542997c3ec972e6", "first": "Orlando Predators", "f1": 1.0, "em": 1.0, "cost": 0.00374, "prompt_tokens": 334, "completion_tokens": 8, "seconds": 1.06}
+{"set": "hotpotqa", "id": "5abbdb9a55429931dba145ad", "first": "Polovtsian Dances", "f1": 1.0, "em": 1.0, "cost": 0.00202, "prompt_tokens": 152, "completion_tokens": 10, "seconds": 1.79}
+{"set": "hotpotqa", "id": "5ae1c3cd554299492dc91b87", "first": "North Kesteven", "f1": 0.6666666666666666, "em": 0.0, "cost": 0.00311, "prompt_tokens": 271, "completion_tokens": 8, "seconds": 1.62}
+{"set": "hotpotqa", "id": "5abb8afe5542993f40c73b1e", "first": "No", "f1": 1.0, "em": 1.0, "cost": 0.0024, "prompt_tokens": 215, "completion_tokens": 5, "seconds": 1.32}
+{"set": "hotpotqa", "id": "5a875fee5542996e4f3087ab", "first": "Lysiloma", "f1": 1.0, "em": 1.0, "cost": 0.0022, "prompt_tokens": 180, "completion_tokens": 8, "seconds": 1.29}
+{"set": "hotpotqa", "id": "5ac2070755429964131be2bd", "first": "331 episodes", "f1": 1.0, "em": 1.0, "cost": 0.00472, "prompt_tokens": 442, "completion_tokens": 6, "seconds": 1.29}
+{"set": "hotpotqa", "id": "5adea2435542992fa25da7e4", "first": "Dallas/Fort Worth International Airport (DFW)", "f1": 0.8888888888888888, "em": 0.0, "cost": 0.0035, "prompt_tokens": 280, "completion_tokens": 14, "seconds": 1.41}
+{"set": "hotpotqa", "id": "5a7bacf2554299294a54aa8d", "first": "New Jersey", "f1": 0.0, "em": 0.0, "cost": 0.00436, "prompt_tokens": 221, "completion_tokens": 43, "seconds": 3.4}
+{"set": "hotpotqa", "id": "5a7cc59c55429909bec767fb", "first": "15 miles", "f1": 0.6666666666666666, "em": 0.0, "cost": 0.00234, "prompt_tokens": 204, "completion_tokens": 6, "seconds": 1.29}
+{"set": "hotpotqa", "id": "5abdc8e755429965af743e3f", "first": "Myles na gCopaleen", "f1": 1.0, "em": 1.0, "cost": 0.00362, "prompt_tokens": 307, "completion_tokens": 11, "seconds": 1.17}
+{"set": "hotpotqa", "id": "5a82c51055429966c78a6a8d", "first": "Westlake Recording Studios in Los Angeles.", "f1": 0.9230769230769231, "em": 0.0, "cost": 0.00365, "prompt_tokens": 305, "completion_tokens": 12, "seconds": 1.33}
+{"set": "hotpotqa", "id": "5a81018755429938b6142287", "first": "Q", "f1": 1.0, "em": 1.0, "cost": 0.00306, "prompt_tokens": 281, "completion_tokens": 5, "seconds": 1.35}
+{"set": "hotpotqa", "id": "5ab959905542996be2020497", "first": "1964 to 1974", "f1": 1.0, "em": 1.0, "cost": 0.00253, "prompt_tokens": 203, "completion_tokens": 10, "seconds": 1.12}
+{"set": "hotpotqa", "id": "5a72f1cf5542994cef4bc414", "first": "Gary Oldman", "f1": 1.0, "em": 1.0, "cost": 0.00263, "prompt_tokens": 228, "completion_tokens": 7, "seconds": 1.32}
+{"set": "hotpotqa", "id": "5ae377415542992e3233c40a", "first": "Zane Grey", "f1": 0.8, "em": 0.0, "cost": 0.00565, "prompt_tokens": 530, "completion_tokens": 7, "seconds": 1.14}
+{"set": "hotpotqa", "id": "5adf0d2d5542993a75d263e1", "first": "Saint Joseph's College of Maine", "f1": 0.75, "em": 0.0, "cost": 0.00301, "prompt_tokens": 251, "completion_tokens": 10, "seconds": 1.07}
+{"set": "hotpotqa", "id": "5a87aa135542996e4f3088b8", "first": "British", "f1": 1.0, "em": 1.0, "cost": 0.00221, "prompt_tokens": 196, "completion_tokens": 5, "seconds": 1.65}
+{"set": "hotpotqa", "id": "5ae4bcfc55429913cc2044eb", "first": "Tricyrtis", "f1": 1.0, "em": 1.0, "cost": 0.00239, "prompt_tokens": 199, "completion_tokens": 8, "seconds": 1.21}
+{"set": "hotpotqa", "id": "5a8cfa2e554299585d9e378b", "first": "Professional footballer", "f1": 1.0, "em": 1.0, "cost": 0.00236, "prompt_tokens": 201, "completion_tokens": 7, "seconds": 1.33}
+{"set": "hotpotqa", "id": "5a8843cd5542994846c1ce75", "first": "Mwabvi River", "f1": 0.0, "em": 0.0, "cost": 0.00495, "prompt_tokens": 455, "completion_tokens": 8, "seconds": 1.45}
+{"set": "hotpotqa", "id": "5a7183575542994082a3e85e", "first": "Pierre Cuypers", "f1": 0.5714285714285714, "em": 0.0, "cost": 0.00271, "prompt_tokens": 231, "completion_tokens": 8, "seconds": 1.26}
+{"set": "hotpotqa", "id": "5ac54cef5542993e66e822da", "first": "American burlesque", "f1": 1.0, "em": 1.0, "cost": 0.00288, "prompt_tokens": 248, "completion_tokens": 8, "seconds": 1.66}
+{"set": "hotpotqa", "id": "5a76244c554299109176e65d", "first": "A Rush of Blood to the Head", "f1": 1.0, "em": 1.0, "cost": 0.00312, "prompt_tokens": 257, "completion_tokens": 11, "seconds": 1.48}
+{"set": "hotpotqa", "id": "5abbf43d5542993f40c73c2f", "first": "The Innocence Mission", "f1": 1.0, "em": 1.0, "cost": 0.00335, "prompt_tokens": 295, "completion_tokens": 8, "seconds": 1.35}
+{"set": "hotpotqa", "id": "5a7fc6645542992e7d278d6e", "first": "Stand-up comedy tours.", "f1": 0.8, "em": 0.0, "cost": 0.00298, "prompt_tokens": 253, "completion_tokens": 9, "seconds": 1.54}
+{"set": "hotpotqa", "id": "5ab73eaf5542992aa3b8c7ef", "first": "Chimpanzee", "f1": 0.0, "em": 0.0, "cost": 0.00277, "prompt_tokens": 242, "completion_tokens": 7, "seconds": 1.42}
+{"set": "hotpotqa", "id": "5ab55455554299488d4d993b", "first": "Over 1 million acres", "f1": 0.8571428571428571, "em": 0.0, "cost": 0.00357, "prompt_tokens": 312, "completion_tokens": 9, "seconds": 1.44}
+{"set": "hotpotqa", "id": "5a7602d8554299109176e5fb", "first": "Dawn French", "f1": 0.8, "em": 0.0, "cost": 0.00256, "prompt_tokens": 221, "completion_tokens": 7, "seconds": 1.46}
+{"set": "hotpotqa", "id": "5ae26197554299495565da51", "first": "Big Machine Records", "f1": 1.0, "em": 1.0, "cost": 0.00482, "prompt_tokens": 447, "completion_tokens": 7, "seconds": 1.79}
+{"set": "hotpotqa", "id": "5adf29f05542993344016c09", "first": "Kramer Guitars", "f1": 1.0, "em": 1.0, "cost": 0.00398, "prompt_tokens": 353, "completion_tokens": 9, "seconds": 1.43}
+{"set": "hotpotqa", "id": "5ae7b001554299540e5a5645", "first": "The most awarded female act of all time.", "f1": 0.7692307692307693, "em": 0.0, "cost": 0.00585, "prompt_tokens": 520, "completion_tokens": 13, "seconds": 1.61}
+{"set": "hotpotqa", "id": "5adf8ade5542993344016ce8", "first": "Koch Industries", "f1": 1.0, "em": 1.0, "cost": 0.00263, "prompt_tokens": 228, "completion_tokens": 7, "seconds": 1.76}
+{"set": "hotpotqa", "id": "5ab2d61155429916697740ff", "first": "Fashion photographer", "f1": 0.6666666666666666, "em": 0.0, "cost": 0.00192, "prompt_tokens": 162, "completion_tokens": 6, "seconds": 1.96}
+{"set": "hotpotqa", "id": "5a8a03985542992e4fca84d6", "first": "2014 New Year Honours", "f1": 0.4, "em": 0.0, "cost": 0.00354, "prompt_tokens": 304, "completion_tokens": 10, "seconds": 1.39}
+{"set": "hotpotqa", "id": "5a7f6fd75542992e7d278cfa", "first": "Rush", "f1": 1.0, "em": 1.0, "cost": 0.00315, "prompt_tokens": 290, "completion_tokens": 5, "seconds": 2.55}
+{"set": "hotpotqa", "id": "5ab29842554299194fa93420", "first": "La mamma morta", "f1": 1.0, "em": 1.0, "cost": 0.00266, "prompt_tokens": 226, "completion_tokens": 8, "seconds": 1.65}
+{"set": "hotpotqa", "id": "5a8888e35542997e5c09a5f6", "first": "Smithfield, Rhode Island", "f1": 1.0, "em": 1.0, "cost": 0.00352, "prompt_tokens": 307, "completion_tokens": 9, "seconds": 1.29}
+{"set": "hotpotqa", "id": "5ac29a835542990b17b1542f", "first": "Sarah Hurst in \u201cEasy Virtue\u201d and Catherine Earnshaw in \u201cWuthering Heights\u201d.", "f1": 0.375, "em": 0.0, "cost": 0.00467, "prompt_tokens": 232, "completion_tokens": 47, "seconds": 2.6}
+{"set": "hotpotqa", "id": "5a7380b955429908901be2d4", "first": "Monsters, Inc.", "f1": 1.0, "em": 1.0, "cost": 0.00413, "prompt_tokens": 368, "completion_tokens": 9, "seconds": 2.21}
+{"set": "hotpotqa", "id": "5ac0a18a5542992a796ded41", "first": "Romance", "f1": 0.6666666666666666, "em": 0.0, "cost": 0.00263, "prompt_tokens": 233, "completion_tokens": 6, "seconds": 1.77}
+{"set": "hotpotqa", "id": "5ab57759554299637185c5a5", "first": "The liberal revolutions of 1848", "f1": 1.0, "em": 1.0, "cost": 0.00284, "prompt_tokens": 224, "completion_tokens": 12, "seconds": 1.42}
+{"set": "hotpotqa", "id": "5a8fa4a5554299458435d6a3", "first": "Community programming", "f1": 0.0, "em": 0.0, "cost": 0.00416, "prompt_tokens": 386, "completion_tokens": 6, "seconds": 1.53}
+{"set": "hotpotqa", "id": "5a901d6c5542995651fb50bd", "first": "Noori", "f1": 1.0, "em": 1.0, "cost": 0.00306, "prompt_tokens": 276, "completion_tokens": 6, "seconds": 1.28}
+{"set": "hotpotqa", "id": "5a8b397955429971feec4674", "first": "Yes", "f1": 1.0, "em": 1.0, "cost": 0.00293, "prompt_tokens": 268, "completion_tokens": 5, "seconds": 1.35}
+{"set": "hotpotqa", "id": "5ab613985542992aa134a418", "first": "Lightweight aluminum foil", "f1": 0.8, "em": 0.0, "cost": 0.00237, "prompt_tokens": 197, "completion_tokens": 8, "seconds": 1.51}
+{"set": "hotpotqa", "id": "5a7cb2ed5542990527d55505", "first": "2017", "f1": 1.0, "em": 1.0, "cost": 0.00358, "prompt_tokens": 328, "completion_tokens": 6, "seconds": 1.83}
+{"set": "hotpotqa", "id": "5a89e98955429946c8d6ea0c", "first": "Miles Davis", "f1": 0.6666666666666666, "em": 0.0, "cost": 0.00272, "prompt_tokens": 242, "completion_tokens": 6, "seconds": 1.72}
+{"set": "hotpotqa", "id": "5ab545d3554299494045ef5c", "first": "Josh", "f1": 1.0, "em": 1.0, "cost": 0.00391, "prompt_tokens": 366, "completion_tokens": 5, "seconds": 1.39}
+{"set": "hotpotqa", "id": "5a7d2c8d5542995ed0d16624", "first": "Steven Tyler", "f1": 1.0, "em": 1.0, "cost": 0.00385, "prompt_tokens": 355, "completion_tokens": 6, "seconds": 1.48}
+{"set": "hotpotqa", "id": "5ac413ca5542997ea680c9e9", "first": "Washington, D.C. metropolitan area", "f1": 0.6666666666666666, "em": 0.0, "cost": 0.00346, "prompt_tokens": 291, "completion_tokens": 11, "seconds": 1.17}
+{"set": "hotpotqa", "id": "5add53fe5542992200553ab1", "first": "Middle Palaeolithic period", "f1": 1.0, "em": 1.0, "cost": 0.00347, "prompt_tokens": 297, "completion_tokens": 10, "seconds": 2.73}
+{"set": "hotpotqa", "id": "5a88644455429938390d3f3f", "first": "The Scanian War", "f1": 1.0, "em": 1.0, "cost": 0.00284, "prompt_tokens": 244, "completion_tokens": 8, "seconds": 2.83}
+{"set": "hotpotqa", "id": "5a7149cf5542994082a3e773", "first": "Brooklyn", "f1": 1.0, "em": 1.0, "cost": 0.00289, "prompt_tokens": 259, "completion_tokens": 6, "seconds": 1.18}
+{"set": "hotpotqa", "id": "5a778b345542992a6e59decf", "first": "W. S. Van Dyke", "f1": 0.4444444444444444, "em": 0.0, "cost": 0.0032, "prompt_tokens": 265, "completion_tokens": 11, "seconds": 1.62}
+{"set": "hotpotqa", "id": "5a77137455429972597f142a", "first": "Ferdinand Anton Ernst Porsche", "f1": 1.0, "em": 1.0, "cost": 0.00321, "prompt_tokens": 271, "completion_tokens": 10, "seconds": 1.93}
+{"set": "hotpotqa", "id": "5a752fb75542993748c897df", "first": "Erreway", "f1": 1.0, "em": 1.0, "cost": 0.00362, "prompt_tokens": 327, "completion_tokens": 7, "seconds": 1.35}
+{"set": "hotpotqa", "id": "5a74b66a55429929fddd84cb", "first": "Colin Campbell", "f1": 0.8, "em": 0.0, "cost": 0.00203, "prompt_tokens": 168, "completion_tokens": 7, "seconds": 1.53}
+{"set": "hotpotqa", "id": "5a86ed6155429960ec39b6d9", "first": "1966", "f1": 1.0, "em": 1.0, "cost": 0.00387, "prompt_tokens": 357, "completion_tokens": 6, "seconds": 1.27}
+{"set": "hotpotqa", "id": "5add24375542992c1e3a2542", "first": "No", "f1": 1.0, "em": 1.0, "cost": 0.00331, "prompt_tokens": 306, "completion_tokens": 5, "seconds": 2.83}
+{"set": "musique", "id": "2hop__731228_609866", "first": "East Dorset", "f1": 1.0, "em": 1.0, "cost": 0.0028, "prompt_tokens": 250, "completion_tokens": 6, "seconds": 1.09}
+{"set": "hotpotqa", "id": "5a7e040f5542990b8f503b13", "first": "Bruce Conner", "f1": 1.0, "em": 1.0, "cost": 0.00177, "prompt_tokens": 142, "completion_tokens": 7, "seconds": 1.67}
+{"set": "musique", "id": "2hop__475070_532404", "first": "Amherst, Nova Scotia", "f1": 0.5, "em": 0.0, "cost": 0.00383, "prompt_tokens": 223, "completion_tokens": 32, "seconds": 1.58}
+{"set": "musique", "id": "2hop__208602_11402", "first": "17.037 square miles", "f1": 1.0, "em": 1.0, "cost": 0.0027, "prompt_tokens": 225, "completion_tokens": 9, "seconds": 0.99}
+{"set": "musique", "id": "2hop__703493_162341", "first": "An Academy Award nomination for Best Supporting Actor.", "f1": 0.9230769230769231, "em": 0.0, "cost": 0.0039, "prompt_tokens": 325, "completion_tokens": 13, "seconds": 1.2}
+{"set": "musique", "id": "2hop__259228_793698", "first": "Moline, Illinois, United States.", "f1": 0.0, "em": 0.0, "cost": 0.00371, "prompt_tokens": 196, "completion_tokens": 35, "seconds": 2.15}
+{"set": "musique", "id": "2hop__13986_40169", "first": "1191", "f1": 1.0, "em": 1.0, "cost": 0.00428, "prompt_tokens": 398, "completion_tokens": 6, "seconds": 1.25}
+{"set": "musique", "id": "2hop__67956_463572", "first": "MGM Records", "f1": 1.0, "em": 1.0, "cost": 0.00449, "prompt_tokens": 414, "completion_tokens": 7, "seconds": 1.29}
+{"set": "musique", "id": "2hop__153573_44085", "first": "Mickey's Revue", "f1": 0.0, "em": 0.0, "cost": 0.00305, "prompt_tokens": 190, "completion_tokens": 23, "seconds": 1.56}
+{"set": "musique", "id": "2hop__135652_669373", "first": "Charles University in Prague", "f1": 0.6666666666666666, "em": 0.0, "cost": 0.00398, "prompt_tokens": 288, "completion_tokens": 22, "seconds": 1.8}
+{"set": "musique", "id": "2hop__50936_90973", "first": "Lacey Chabert", "f1": 1.0, "em": 1.0, "cost": 0.00364, "prompt_tokens": 319, "completion_tokens": 9, "seconds": 1.14}
+{"set": "musique", "id": "2hop__115515_779396", "first": "University of Glasgow", "f1": 1.0, "em": 1.0, "cost": 0.00357, "prompt_tokens": 192, "completion_tokens": 33, "seconds": 2.54}
+{"set": "musique", "id": "2hop__527400_159673", "first": "The Hateful Eight", "f1": 1.0, "em": 1.0, "cost": 0.00251, "prompt_tokens": 211, "completion_tokens": 8, "seconds": 1.06}
+{"set": "musique", "id": "2hop__861157_135481", "first": "International Tennis Federation (ITF)", "f1": 0.8571428571428571, "em": 0.0, "cost": 0.00448, "prompt_tokens": 248, "completion_tokens": 40, "seconds": 2.76}
+{"set": "musique", "id": "2hop__29752_814677", "first": "Ancient Egyptian religion", "f1": 1.0, "em": 1.0, "cost": 0.00655, "prompt_tokens": 435, "completion_tokens": 44, "seconds": 3.14}
+{"set": "musique", "id": "2hop__68590_27628", "first": "Vitor Const\u00e2ncio", "f1": 1.0, "em": 1.0, "cost": 0.00489, "prompt_tokens": 444, "completion_tokens": 9, "seconds": 1.17}
+{"set": "musique", "id": "2hop__593688_292889", "first": "Senegal", "f1": 1.0, "em": 1.0, "cost": 0.00316, "prompt_tokens": 286, "completion_tokens": 6, "seconds": 1.04}
+{"set": "musique", "id": "2hop__278022_71701", "first": "1938", "f1": 0.0, "em": 0.0, "cost": 0.00415, "prompt_tokens": 305, "completion_tokens": 22, "seconds": 2.04}
+{"set": "musique", "id": "2hop__598467_68489", "first": "Snapper Foster", "f1": 1.0, "em": 1.0, "cost": 0.00253, "prompt_tokens": 218, "completion_tokens": 7, "seconds": 1.02}
+{"set": "musique", "id": "2hop__370564_71701", "first": "1938", "f1": 0.0, "em": 0.0, "cost": 0.0039, "prompt_tokens": 250, "completion_tokens": 28, "seconds": 2.17}
+{"set": "musique", "id": "2hop__39954_80303", "first": "Selous Game Reserve", "f1": 1.0, "em": 1.0, "cost": 0.00361, "prompt_tokens": 321, "completion_tokens": 8, "seconds": 1.16}
+{"set": "musique", "id": "2hop__734057_88628", "first": "Jeff Bridges", "f1": 0.0, "em": 0.0, "cost": 0.00749, "prompt_tokens": 184, "completion_tokens": 113, "seconds": 3.26}
+{"set": "musique", "id": "2hop__69765_43945", "first": "It galvanized support for American independence from Great Britain.", "f1": 0.5882352941176471, "em": 0.0, "cost": 0.00375, "prompt_tokens": 305, "completion_tokens": 14, "seconds": 1.41}
+{"set": "musique", "id": "2hop__464479_70131", "first": "World War I veterans", "f1": 0.7272727272727273, "em": 0.0, "cost": 0.00344, "prompt_tokens": 304, "completion_tokens": 8, "seconds": 1.93}
+{"set": "musique", "id": "2hop__503085_110222", "first": "10 June 1819", "f1": 1.0, "em": 1.0, "cost": 0.00316, "prompt_tokens": 271, "completion_tokens": 9, "seconds": 1.23}
+{"set": "musique", "id": "2hop__414193_176917", "first": "Dougray Scott", "f1": 1.0, "em": 1.0, "cost": 0.0046, "prompt_tokens": 310, "completion_tokens": 30, "seconds": 1.85}
+{"set": "musique", "id": "2hop__245835_762148", "first": "Vince Herman", "f1": 1.0, "em": 1.0, "cost": 0.00392, "prompt_tokens": 357, "completion_tokens": 7, "seconds": 1.47}
+{"set": "musique", "id": "2hop__203985_524737", "first": "Southwest Independent Soccer League", "f1": 1.0, "em": 1.0, "cost": 0.00687, "prompt_tokens": 387, "completion_tokens": 60, "seconds": 3.73}
+{"set": "musique", "id": "2hop__44522_58556", "first": "Federal Food, Drug, and Cosmetic Act (FD&C)", "f1": 0.3333333333333333, "em": 0.0, "cost": 0.00629, "prompt_tokens": 344, "completion_tokens": 57, "seconds": 3.18}
+{"set": "musique", "id": "2hop__231805_514393", "first": "Somersby, Lincolnshire", "f1": 0.6666666666666666, "em": 0.0, "cost": 0.004, "prompt_tokens": 245, "completion_tokens": 31, "seconds": 2.41}
+{"set": "musique", "id": "2hop__424908_500483", "first": "Cis\u00f3w-Or\u0142owiny Landscape Park", "f1": 0.0, "em": 0.0, "cost": 0.0037, "prompt_tokens": 210, "completion_tokens": 32, "seconds": 1.47}
+{"set": "musique", "id": "2hop__16632_110014", "first": "1517", "f1": 1.0, "em": 1.0, "cost": 0.00609, "prompt_tokens": 579, "completion_tokens": 6, "seconds": 1.01}
+{"set": "musique", "id": "2hop__216535_370666", "first": "Marne-la-Vall\u00e9e", "f1": 0.0, "em": 0.0, "cost": 0.00867, "prompt_tokens": 272, "completion_tokens": 119, "seconds": 5.39}
+{"set": "musique", "id": "2hop__72118_83769", "first": "Fred O'Bannion", "f1": 1.0, "em": 1.0, "cost": 0.00386, "prompt_tokens": 336, "completion_tokens": 10, "seconds": 2.22}
+{"set": "musique", "id": "2hop__424294_19033", "first": "The Great American Bash", "f1": 1.0, "em": 1.0, "cost": 0.00324, "prompt_tokens": 284, "completion_tokens": 8, "seconds": 1.52}
+{"set": "musique", "id": "2hop__72686_83769", "first": "Fred O'Bannion", "f1": 1.0, "em": 1.0, "cost": 0.00518, "prompt_tokens": 468, "completion_tokens": 10, "seconds": 2.2}
+{"set": "musique", "id": "2hop__818692_113442", "first": "13 August 1896", "f1": 1.0, "em": 1.0, "cost": 0.00331, "prompt_tokens": 286, "completion_tokens": 9, "seconds": 1.23}
+{"set": "musique", "id": "2hop__80637_19033", "first": "The Great American Bash", "f1": 1.0, "em": 1.0, "cost": 0.00379, "prompt_tokens": 339, "completion_tokens": 8, "seconds": 1.87}
+{"set": "musique", "id": "2hop__272714_113442", "first": "13 August 1896", "f1": 1.0, "em": 1.0, "cost": 0.00373, "prompt_tokens": 328, "completion_tokens": 9, "seconds": 1.62}
+{"set": "musique", "id": "2hop__88834_425488", "first": "Terri Irwin", "f1": 1.0, "em": 1.0, "cost": 0.00333, "prompt_tokens": 293, "completion_tokens": 8, "seconds": 1.19}
+{"set": "musique", "id": "2hop__367318_7292", "first": "George Benson", "f1": 1.0, "em": 1.0, "cost": 0.00247, "prompt_tokens": 217, "completion_tokens": 6, "seconds": 1.43}
+{"set": "musique", "id": "2hop__48784_70131", "first": "War veterans.", "f1": 0.4444444444444444, "em": 0.0, "cost": 0.0076, "prompt_tokens": 415, "completion_tokens": 69, "seconds": 5.27}
+{"set": "musique", "id": "2hop__92590_43786", "first": "Washington, D.C.", "f1": 1.0, "em": 1.0, "cost": 0.00422, "prompt_tokens": 377, "completion_tokens": 9, "seconds": 1.43}
+{"set": "musique", "id": "2hop__848156_130869", "first": "Washington, D.C.", "f1": 1.0, "em": 1.0, "cost": 0.00352, "prompt_tokens": 307, "completion_tokens": 9, "seconds": 1.44}
+{"set": "musique", "id": "2hop__448615_127908", "first": "Major League Soccer (MLS)", "f1": 0.8571428571428571, "em": 0.0, "cost": 0.00239, "prompt_tokens": 189, "completion_tokens": 10, "seconds": 4.75}
+{"set": "musique", "id": "2hop__265989_531490", "first": "Jane Greer", "f1": 1.0, "em": 1.0, "cost": 0.00327, "prompt_tokens": 292, "completion_tokens": 7, "seconds": 1.4}
+{"set": "musique", "id": "2hop__820739_250752", "first": "Glen Morgan", "f1": 1.0, "em": 1.0, "cost": 0.00365, "prompt_tokens": 255, "completion_tokens": 22, "seconds": 1.69}
+{"set": "musique", "id": "2hop__96812_130869", "first": "Massachusetts", "f1": 0.0, "em": 0.0, "cost": 0.00175, "prompt_tokens": 145, "completion_tokens": 6, "seconds": 2.54}
+{"set": "musique", "id": "2hop__498061_88622", "first": "Not specified.", "f1": 0.0, "em": 0.0, "cost": 0.01009, "prompt_tokens": 254, "completion_tokens": 151, "seconds": 6.76}
+{"set": "musique", "id": "2hop__223655_463572", "first": "MGM Records", "f1": 1.0, "em": 1.0, "cost": 0.00309, "prompt_tokens": 274, "completion_tokens": 7, "seconds": 1.39}
+{"set": "musique", "id": "2hop__2299_38663", "first": "22.61%", "f1": 0.0, "em": 0.0, "cost": 0.00509, "prompt_tokens": 314, "completion_tokens": 39, "seconds": 2.19}
+{"set": "musique", "id": "2hop__96177_62765", "first": "Dathan", "f1": 1.0, "em": 1.0, "cost": 0.00396, "prompt_tokens": 366, "completion_tokens": 6, "seconds": 1.32}
+{"set": "musique", "id": "2hop__128342_375952", "first": "Santa Barbara County", "f1": 1.0, "em": 1.0, "cost": 0.00533, "prompt_tokens": 288, "completion_tokens": 49, "seconds": 2.91}
+{"set": "musique", "id": "2hop__62369_84616", "first": "Best Performance by a Leading Actress in a Play in Ondine", "f1": 0.9473684210526315, "em": 0.0, "cost": 0.0042, "prompt_tokens": 340, "completion_tokens": 16, "seconds": 2.87}
+{"set": "musique", "id": "2hop__301587_233146", "first": "Amschel Moses Rothschild", "f1": 1.0, "em": 1.0, "cost": 0.00612, "prompt_tokens": 267, "completion_tokens": 69, "seconds": 3.45}
+{"set": "musique", "id": "2hop__403580_37168", "first": "551\u2013600", "f1": 0.0, "em": 0.0, "cost": 0.00324, "prompt_tokens": 289, "completion_tokens": 7, "seconds": 1.29}
+{"set": "musique", "id": "2hop__21103_16254", "first": "92%", "f1": 0.6666666666666666, "em": 0.0, "cost": 0.0039, "prompt_tokens": 360, "completion_tokens": 6, "seconds": 1.34}
+{"set": "musique", "id": "2hop__121386_37168", "first": "551\u2013600", "f1": 0.0, "em": 0.0, "cost": 0.00276, "prompt_tokens": 241, "completion_tokens": 7, "seconds": 1.43}
+{"set": "musique", "id": "2hop__748182_78303", "first": "Cordell Walker", "f1": 1.0, "em": 1.0, "cost": 0.00292, "prompt_tokens": 257, "completion_tokens": 7, "seconds": 1.01}
+{"set": "musique", "id": "2hop__227791_75487", "first": "Andrew Scheer", "f1": 1.0, "em": 1.0, "cost": 0.00393, "prompt_tokens": 358, "completion_tokens": 7, "seconds": 1.1}
+{"set": "musique", "id": "2hop__21104_16335", "first": "Shared Middle Eastern ancestry and admixture with southern Europeans.", "f1": 0.11764705882352941, "em": 0.0, "cost": 0.00635, "prompt_tokens": 465, "completion_tokens": 34, "seconds": 1.45}
+{"set": "musique", "id": "2hop__64537_482364", "first": "Aeson", "f1": 1.0, "em": 1.0, "cost": 0.0054, "prompt_tokens": 445, "completion_tokens": 19, "seconds": 1.42}
+{"set": "musique", "id": "2hop__159816_37168", "first": "701+", "f1": 0.0, "em": 0.0, "cost": 0.00555, "prompt_tokens": 370, "completion_tokens": 37, "seconds": 2.88}
+{"set": "musique", "id": "2hop__96194_78303", "first": "Cordell Walker", "f1": 1.0, "em": 1.0, "cost": 0.0031, "prompt_tokens": 275, "completion_tokens": 7, "seconds": 2.0}
+{"set": "musique", "id": "2hop__17508_17335", "first": "323 BC", "f1": 1.0, "em": 1.0, "cost": 0.00387, "prompt_tokens": 357, "completion_tokens": 6, "seconds": 1.13}
+{"set": "musique", "id": "2hop__78766_461854", "first": "Laurence Olivier", "f1": 1.0, "em": 1.0, "cost": 0.00817, "prompt_tokens": 637, "completion_tokens": 36, "seconds": 4.28}
+{"set": "musique", "id": "2hop__852122_150107", "first": "Association for Computing Machinery (ACM)", "f1": 0.8888888888888888, "em": 0.0, "cost": 0.00306, "prompt_tokens": 161, "completion_tokens": 29, "seconds": 3.03}
+{"set": "musique", "id": "2hop__445963_6095", "first": "1792", "f1": 1.0, "em": 1.0, "cost": 0.00253, "prompt_tokens": 223, "completion_tokens": 6, "seconds": 1.08}
+{"set": "musique", "id": "2hop__71165_807969", "first": "Liverpool", "f1": 0.0, "em": 0.0, "cost": 0.0033, "prompt_tokens": 305, "completion_tokens": 5, "seconds": 1.57}
+{"set": "musique", "id": "2hop__50087_807969", "first": "Liverpool", "f1": 0.0, "em": 0.0, "cost": 0.0031, "prompt_tokens": 285, "completion_tokens": 5, "seconds": 1.09}
+{"set": "musique", "id": "2hop__207597_63853", "first": "Thaba Putsoa", "f1": 1.0, "em": 1.0, "cost": 0.00394, "prompt_tokens": 279, "completion_tokens": 23, "seconds": 1.34}
+{"set": "musique", "id": "2hop__96096_78606", "first": "Joyce Van Patten", "f1": 1.0, "em": 1.0, "cost": 0.00589, "prompt_tokens": 544, "completion_tokens": 9, "seconds": 1.2}
+{"set": "musique", "id": "2hop__434218_29905", "first": "29", "f1": 0.0, "em": 0.0, "cost": 0.00909, "prompt_tokens": 514, "completion_tokens": 79, "seconds": 4.2}
+{"set": "musique", "id": "2hop__487706_40501", "first": "75,000 to 100,000 refugees", "f1": 0.8571428571428571, "em": 0.0, "cost": 0.00442, "prompt_tokens": 377, "completion_tokens": 13, "seconds": 2.23}
+{"set": "musique", "id": "2hop__56806_7298", "first": "Michael Bubl\u00e9", "f1": 1.0, "em": 1.0, "cost": 0.00533, "prompt_tokens": 493, "completion_tokens": 8, "seconds": 1.29}
+{"set": "musique", "id": "2hop__476927_31270", "first": "45 miles (72 km) northwest of Nashville.", "f1": 0.25, "em": 0.0, "cost": 0.00431, "prompt_tokens": 291, "completion_tokens": 28, "seconds": 2.33}
+{"set": "musique", "id": "3hop1__103662_443779_52195", "first": "Francisco Guterres", "f1": 1.0, "em": 1.0, "cost": 0.01155, "prompt_tokens": 945, "completion_tokens": 42, "seconds": 2.08}
+{"set": "musique", "id": "3hop1__106900_443779_52195", "first": "Francisco Guterres", "f1": 1.0, "em": 1.0, "cost": 0.01245, "prompt_tokens": 1000, "completion_tokens": 49, "seconds": 2.88}
+{"set": "musique", "id": "3hop1__488744_443779_52195", "first": "Francisco Guterres", "f1": 1.0, "em": 1.0, "cost": 0.01149, "prompt_tokens": 919, "completion_tokens": 46, "seconds": 2.64}
+{"set": "musique", "id": "3hop1__45612_502967_84283", "first": "Warner Music Group", "f1": 1.0, "em": 1.0, "cost": 0.0036, "prompt_tokens": 320, "completion_tokens": 8, "seconds": 1.24}
+{"set": "musique", "id": "3hop1__142044_538202_84283", "first": "Warner Music Group", "f1": 1.0, "em": 1.0, "cost": 0.00318, "prompt_tokens": 278, "completion_tokens": 8, "seconds": 1.38}
+{"set": "musique", "id": "3hop1__53690_161697_49779", "first": "Regis Philbin", "f1": 0.0, "em": 0.0, "cost": 0.00495, "prompt_tokens": 380, "completion_tokens": 23, "seconds": 2.14}
+{"set": "musique", "id": "3hop1__622497_160088_85460", "first": "Not provided.", "f1": 0.0, "em": 0.0, "cost": 0.00453, "prompt_tokens": 313, "completion_tokens": 28, "seconds": 1.86}
+{"set": "musique", "id": "3hop1__622497_160088_73916", "first": "Not provided.", "f1": 0.0, "em": 0.0, "cost": 0.00452, "prompt_tokens": 312, "completion_tokens": 28, "seconds": 2.63}
+{"set": "musique", "id": "3hop2__304722_591230_63959", "first": "1 December 2010", "f1": 1.0, "em": 1.0, "cost": 0.00688, "prompt_tokens": 543, "completion_tokens": 29, "seconds": 1.81}
+{"set": "musique", "id": "3hop2__304722_398767_63959", "first": "1 December 2010", "f1": 1.0, "em": 1.0, "cost": 0.00852, "prompt_tokens": 707, "completion_tokens": 29, "seconds": 2.78}
+{"set": "musique", "id": "3hop1__239036_15840_36014", "first": "Five games per year.", "f1": 0.4, "em": 0.0, "cost": 0.00663, "prompt_tokens": 618, "completion_tokens": 9, "seconds": 5.53}
+{"set": "musique", "id": "3hop1__786632_831637_91775", "first": "Sea, Air, and Land", "f1": 1.0, "em": 1.0, "cost": 0.00296, "prompt_tokens": 246, "completion_tokens": 10, "seconds": 1.05}
+{"set": "musique", "id": "3hop1__324448_831637_91775", "first": "Sea, Air, and Land", "f1": 1.0, "em": 1.0, "cost": 0.00272, "prompt_tokens": 222, "completion_tokens": 10, "seconds": 1.43}
+{"set": "musique", "id": "3hop1__433054_831637_91775", "first": "Sea, Air, and Land", "f1": 1.0, "em": 1.0, "cost": 0.00465, "prompt_tokens": 280, "completion_tokens": 37, "seconds": 4.0}
+{"set": "musique", "id": "3hop1__617062_127905_92225", "first": "March 29, 2018", "f1": 1.0, "em": 1.0, "cost": 0.00573, "prompt_tokens": 433, "completion_tokens": 28, "seconds": 1.72}
+{"set": "musique", "id": "3hop1__798544_514761_594810", "first": "Warner Bros. Records Nashville", "f1": 0.8571428571428571, "em": 0.0, "cost": 0.00423, "prompt_tokens": 288, "completion_tokens": 27, "seconds": 1.86}
+{"set": "musique", "id": "3hop1__305566_568433_51423", "first": "Casa Loma", "f1": 1.0, "em": 1.0, "cost": 0.00256, "prompt_tokens": 71, "completion_tokens": 37, "seconds": 2.0}
+{"set": "musique", "id": "3hop1__862117_792411_51423", "first": "Casa Loma", "f1": 1.0, "em": 1.0, "cost": 0.00272, "prompt_tokens": 237, "completion_tokens": 7, "seconds": 1.07}
+{"set": "musique", "id": "3hop1__671542_665330_51423", "first": "Casa Loma", "f1": 1.0, "em": 1.0, "cost": 0.0038, "prompt_tokens": 260, "completion_tokens": 24, "seconds": 2.28}
+{"set": "musique", "id": "3hop1__540585_568433_51423", "first": "Casa Loma", "f1": 1.0, "em": 1.0, "cost": 0.00323, "prompt_tokens": 288, "completion_tokens": 7, "seconds": 1.4}
+{"set": "musique", "id": "3hop1__458916_665330_47686", "first": "Toronto Coach Terminal, 610 Bay Street.", "f1": 0.6666666666666666, "em": 0.0, "cost": 0.0062, "prompt_tokens": 380, "completion_tokens": 48, "seconds": 2.39}
+{"set": "musique", "id": "3hop1__241001_568433_47686", "first": "Toronto Coach Terminal, 610 Bay Street.", "f1": 0.6666666666666666, "em": 0.0, "cost": 0.00402, "prompt_tokens": 272, "completion_tokens": 26, "seconds": 2.09}
+{"set": "musique", "id": "3hop2__90327_87184_76291", "first": "The 2014 elections.", "f1": 0.0, "em": 0.0, "cost": 0.00437, "prompt_tokens": 327, "completion_tokens": 22, "seconds": 1.46}
+{"set": "musique", "id": "3hop1__132967_40769_64047", "first": "April 2012", "f1": 0.5, "em": 0.0, "cost": 0.00466, "prompt_tokens": 426, "completion_tokens": 8, "seconds": 1.08}
+{"set": "musique", "id": "3hop1__379231_40769_64047", "first": "March 2012", "f1": 0.25, "em": 0.0, "cost": 0.00724, "prompt_tokens": 374, "completion_tokens": 70, "seconds": 3.82}
+{"set": "musique", "id": "3hop1__51933_40769_64047", "first": "March 2012", "f1": 0.25, "em": 0.0, "cost": 0.00945, "prompt_tokens": 665, "completion_tokens": 56, "seconds": 3.08}
+{"set": "musique", "id": "3hop2__132957_132967_40768", "first": "A decade after the 1973 oil crisis.", "f1": 0.0, "em": 0.0, "cost": 0.00633, "prompt_tokens": 358, "completion_tokens": 55, "seconds": 2.05}
+{"set": "musique", "id": "3hop2__132957_593597_40768", "first": "A decade after the 1973 oil crisis.", "f1": 0.0, "em": 0.0, "cost": 0.00507, "prompt_tokens": 437, "completion_tokens": 14, "seconds": 1.42}
+{"set": "musique", "id": "3hop2__132957_76377_40768", "first": "1983", "f1": 0.0, "em": 0.0, "cost": 0.00526, "prompt_tokens": 351, "completion_tokens": 35, "seconds": 2.68}
+{"set": "musique", "id": "3hop1__140786_2053_5289", "first": "Oriole Records", "f1": 1.0, "em": 1.0, "cost": 0.00328, "prompt_tokens": 293, "completion_tokens": 7, "seconds": 1.05}
+{"set": "musique", "id": "2hop__131951_643670", "first": "Het Scheur", "f1": 1.0, "em": 1.0, "cost": 0.00408, "prompt_tokens": 208, "completion_tokens": 40, "seconds": 2.2}
+{"set": "musique", "id": "2hop__6827_49664", "first": "Bank of Italy", "f1": 1.0, "em": 1.0, "cost": 0.00502, "prompt_tokens": 467, "completion_tokens": 7, "seconds": 1.24}
+{"set": "musique", "id": "2hop__283_574195", "first": "National Institute of Dramatic Art (NIDA)", "f1": 0.9090909090909091, "em": 0.0, "cost": 0.00541, "prompt_tokens": 326, "completion_tokens": 43, "seconds": 2.85}
+{"set": "musique", "id": "2hop__804417_126089", "first": "Johan Remkes", "f1": 1.0, "em": 1.0, "cost": 0.00236, "prompt_tokens": 196, "completion_tokens": 8, "seconds": 1.12}
+{"set": "musique", "id": "2hop__835914_91104", "first": "ATS-6", "f1": 1.0, "em": 1.0, "cost": 0.00481, "prompt_tokens": 321, "completion_tokens": 32, "seconds": 2.51}
+{"set": "musique", "id": "2hop__545711_52835", "first": "John D. Loudermilk", "f1": 1.0, "em": 1.0, "cost": 0.00375, "prompt_tokens": 325, "completion_tokens": 10, "seconds": 1.3}
+{"set": "musique", "id": "2hop__329591_91104", "first": "ATS-6", "f1": 1.0, "em": 1.0, "cost": 0.00582, "prompt_tokens": 387, "completion_tokens": 39, "seconds": 3.16}
+{"set": "musique", "id": "2hop__695364_513121", "first": "Richard Ainley", "f1": 0.5, "em": 0.0, "cost": 0.00199, "prompt_tokens": 164, "completion_tokens": 7, "seconds": 2.3}
+{"set": "musique", "id": "3hop1__131783_131926_90707", "first": "Cairo, Illinois", "f1": 0.5714285714285714, "em": 0.0, "cost": 0.00409, "prompt_tokens": 369, "completion_tokens": 8, "seconds": 1.56}
+{"set": "musique", "id": "2hop__788306_131879", "first": "River Great Ouse", "f1": 1.0, "em": 1.0, "cost": 0.00359, "prompt_tokens": 319, "completion_tokens": 8, "seconds": 3.32}
+{"set": "musique", "id": "3hop1__635099_131926_13165", "first": "Treaty of Paris", "f1": 1.0, "em": 1.0, "cost": 0.00391, "prompt_tokens": 351, "completion_tokens": 8, "seconds": 1.36}
+{"set": "musique", "id": "3hop2__782397_467331_162182", "first": "South Central Coast", "f1": 1.0, "em": 1.0, "cost": 0.00372, "prompt_tokens": 227, "completion_tokens": 29, "seconds": 2.77}
+{"set": "musique", "id": "3hop2__90098_19639_10557", "first": "Medieval Latin", "f1": 1.0, "em": 1.0, "cost": 0.00687, "prompt_tokens": 652, "completion_tokens": 7, "seconds": 1.43}
+{"set": "musique", "id": "3hop1__103180_214799_259594", "first": "East Germany", "f1": 1.0, "em": 1.0, "cost": 0.00328, "prompt_tokens": 118, "completion_tokens": 42, "seconds": 2.41}
+{"set": "musique", "id": "3hop1__222497_309482_80702", "first": "Rialto Bridge", "f1": 1.0, "em": 1.0, "cost": 0.00371, "prompt_tokens": 331, "completion_tokens": 8, "seconds": 1.27}
+{"set": "musique", "id": "2hop__52283_75184", "first": "Jennifer Parker", "f1": 0.0, "em": 0.0, "cost": 0.00862, "prompt_tokens": 332, "completion_tokens": 106, "seconds": 4.39}
+{"set": "musique", "id": "2hop__6736_6733", "first": "Barcelona province", "f1": 0.0, "em": 0.0, "cost": 0.00684, "prompt_tokens": 114, "completion_tokens": 114, "seconds": 3.71}
+{"set": "musique", "id": "3hop2__93066_88342_47738", "first": "2013", "f1": 0.0, "em": 0.0, "cost": 0.00458, "prompt_tokens": 268, "completion_tokens": 38, "seconds": 2.48}
+{"set": "musique", "id": "3hop1__108833_720914_27537", "first": "To attend the papal conclave in Rome.", "f1": 0.6, "em": 0.0, "cost": 0.00461, "prompt_tokens": 241, "completion_tokens": 44, "seconds": 1.84}
+{"set": "musique", "id": "3hop2__326964_573858_7713", "first": "About 400 years.", "f1": 1.0, "em": 1.0, "cost": 0.00769, "prompt_tokens": 724, "completion_tokens": 9, "seconds": 1.02}
+{"set": "musique", "id": "3hop1__532517_214799_259594", "first": "East Germany", "f1": 1.0, "em": 1.0, "cost": 0.003, "prompt_tokens": 115, "completion_tokens": 37, "seconds": 2.69}
+{"set": "musique", "id": "3hop1__857_846_7791", "first": "One", "f1": 0.0, "em": 0.0, "cost": 0.0046, "prompt_tokens": 435, "completion_tokens": 5, "seconds": 1.25}
+{"set": "musique", "id": "3hop1__320697_547811_41132", "first": "22 times", "f1": 0.6666666666666666, "em": 0.0, "cost": 0.00791, "prompt_tokens": 681, "completion_tokens": 22, "seconds": 1.82}
+{"set": "musique", "id": "3hop2__127483_125104_10557", "first": "Medieval Latin", "f1": 1.0, "em": 1.0, "cost": 0.0047, "prompt_tokens": 435, "completion_tokens": 7, "seconds": 1.25}
+{"set": "musique", "id": "3hop1__135659_87694_124169", "first": "1952", "f1": 1.0, "em": 1.0, "cost": 0.00314, "prompt_tokens": 284, "completion_tokens": 6, "seconds": 0.95}
+{"set": "musique", "id": "3hop1__135793_87694_64412", "first": "11 February 1929", "f1": 1.0, "em": 1.0, "cost": 0.0034, "prompt_tokens": 295, "completion_tokens": 9, "seconds": 1.13}
+{"set": "musique", "id": "3hop2__326964_36852_7713", "first": "About 400 years.", "f1": 1.0, "em": 1.0, "cost": 0.00917, "prompt_tokens": 732, "completion_tokens": 37, "seconds": 2.53}
+{"set": "musique", "id": "3hop2__209741_89048_66294", "first": "Lawrence Hilton-Jacobs", "f1": 0.4, "em": 0.0, "cost": 0.00616, "prompt_tokens": 496, "completion_tokens": 24, "seconds": 1.59}
+{"set": "musique", "id": "3hop1__178435_547811_80702", "first": "Calvin Coolidge Memorial Bridge", "f1": 0.3333333333333333, "em": 0.0, "cost": 0.00671, "prompt_tokens": 506, "completion_tokens": 33, "seconds": 3.0}
+{"set": "musique", "id": "3hop1__637555_339990_15538", "first": "1995", "f1": 0.0, "em": 0.0, "cost": 0.00533, "prompt_tokens": 373, "completion_tokens": 32, "seconds": 1.93}
+{"set": "musique", "id": "3hop2__809962_89048_66294", "first": "Lawrence Hilton-Jacobs", "f1": 0.4, "em": 0.0, "cost": 0.00639, "prompt_tokens": 514, "completion_tokens": 25, "seconds": 1.61}
+{"set": "musique", "id": "3hop1__857_846_7877", "first": "Two", "f1": 1.0, "em": 1.0, "cost": 0.00455, "prompt_tokens": 360, "completion_tokens": 19, "seconds": 1.76}
+{"set": "musique", "id": "3hop1__353661_629431_64412", "first": "11 February 1929", "f1": 1.0, "em": 1.0, "cost": 0.00448, "prompt_tokens": 403, "completion_tokens": 9, "seconds": 1.12}
+{"set": "musique", "id": "3hop1__579562_629431_64412", "first": "11 February 1929", "f1": 1.0, "em": 1.0, "cost": 0.00535, "prompt_tokens": 490, "completion_tokens": 9, "seconds": 1.15}
+{"set": "musique", "id": "3hop1__773623_87694_124169", "first": "1952", "f1": 1.0, "em": 1.0, "cost": 0.00514, "prompt_tokens": 284, "completion_tokens": 46, "seconds": 2.26}
+{"set": "musique", "id": "3hop1__353661_629431_124169", "first": "1952", "f1": 1.0, "em": 1.0, "cost": 0.00544, "prompt_tokens": 409, "completion_tokens": 27, "seconds": 2.07}
+{"set": "musique", "id": "4hop1__94201_642284_131926_13165", "first": "Treaty of Paris", "f1": 1.0, "em": 1.0, "cost": 0.0077, "prompt_tokens": 640, "completion_tokens": 26, "seconds": 1.52}
+{"set": "musique", "id": "4hop1__94201_642284_131926_87157", "first": "Southwards", "f1": 0.2222222222222222, "em": 0.0, "cost": 0.00589, "prompt_tokens": 484, "completion_tokens": 21, "seconds": 1.77}
+{"set": "musique", "id": "4hop1__341156_49925_13759_736921", "first": "Saxony-Anhalt", "f1": 1.0, "em": 1.0, "cost": 0.0147675, "prompt_tokens": 1086, "completion_tokens": 24, "seconds": 1.57}
+{"set": "musique", "id": "3hop1__764280_834494_34053", "first": "1905", "f1": 1.0, "em": 1.0, "cost": 0.00569, "prompt_tokens": 409, "completion_tokens": 32, "seconds": 2.48}
+{"set": "musique", "id": "3hop1__857_846_7713", "first": "About 400 years", "f1": 1.0, "em": 1.0, "cost": 0.00658, "prompt_tokens": 618, "completion_tokens": 8, "seconds": 5.22}
+{"set": "musique", "id": "4hop2__161602_426860_88460_21074", "first": "The Ministry of Education", "f1": 1.0, "em": 1.0, "cost": 0.00368, "prompt_tokens": 243, "completion_tokens": 25, "seconds": 2.14}
+{"set": "musique", "id": "4hop2__161602_474028_88460_21074", "first": "The Ministry of Education", "f1": 1.0, "em": 1.0, "cost": 0.00389, "prompt_tokens": 204, "completion_tokens": 37, "seconds": 2.23}
+{"set": "musique", "id": "4hop1__264443_49925_13759_736921", "first": "Germany", "f1": 0.0, "em": 0.0, "cost": 0.00894, "prompt_tokens": 664, "completion_tokens": 46, "seconds": 3.25}
+{"set": "musique", "id": "4hop2__161602_474028_88460_21062", "first": "No.", "f1": 0.0, "em": 0.0, "cost": 0.00586, "prompt_tokens": 461, "completion_tokens": 25, "seconds": 2.83}
+{"set": "musique", "id": "4hop1__436202_378185_282674_759393", "first": "Green Bay", "f1": 1.0, "em": 1.0, "cost": 0.00532, "prompt_tokens": 127, "completion_tokens": 81, "seconds": 4.07}
+{"set": "musique", "id": "4hop1__636860_49925_13759_736921", "first": "Saxony-Anhalt", "f1": 1.0, "em": 1.0, "cost": 0.00863, "prompt_tokens": 583, "completion_tokens": 56, "seconds": 4.04}
+{"set": "musique", "id": "4hop2__161602_474028_88460_86452", "first": "1989", "f1": 1.0, "em": 1.0, "cost": 0.00354, "prompt_tokens": 324, "completion_tokens": 6, "seconds": 1.47}
+{"set": "musique", "id": "4hop2__9988_261673_70784_61381", "first": "1932", "f1": 1.0, "em": 1.0, "cost": 0.00671, "prompt_tokens": 641, "completion_tokens": 6, "seconds": 1.13}
+{"set": "musique", "id": "4hop3__638064_88460_30152_20999", "first": "During the Christian Reconquista of the peninsula.", "f1": 0.0, "em": 0.0, "cost": 0.00918, "prompt_tokens": 518, "completion_tokens": 80, "seconds": 2.97}
+{"set": "musique", "id": "4hop1__802394_153080_159767_81096", "first": "Mario Andretti", "f1": 1.0, "em": 1.0, "cost": 0.00698, "prompt_tokens": 488, "completion_tokens": 42, "seconds": 1.85}
+{"set": "musique", "id": "4hop1__638706_378185_282674_759393", "first": "Ottawa", "f1": 0.0, "em": 0.0, "cost": 0.00836, "prompt_tokens": 196, "completion_tokens": 128, "seconds": 6.22}
+{"set": "musique", "id": "4hop1__342858_131850_33952_34099", "first": "Four years.", "f1": 0.0, "em": 0.0, "cost": 0.00578, "prompt_tokens": 408, "completion_tokens": 34, "seconds": 2.51}
+{"set": "musique", "id": "4hop1__324759_378185_282674_759393", "first": "Oshkosh", "f1": 0.0, "em": 0.0, "cost": 0.00842, "prompt_tokens": 227, "completion_tokens": 123, "seconds": 6.76}
+{"set": "musique", "id": "4hop1__131632_32392_823060_610794", "first": "Richland County", "f1": 1.0, "em": 1.0, "cost": 0.00502, "prompt_tokens": 377, "completion_tokens": 25, "seconds": 2.12}
+{"set": "musique", "id": "4hop3__130404_29339_508306_70744", "first": "University of South Carolina", "f1": 1.0, "em": 1.0, "cost": 0.00589, "prompt_tokens": 409, "completion_tokens": 36, "seconds": 1.9}
+{"set": "musique", "id": "4hop1__567737_141375_458768_33677", "first": "2013", "f1": 1.0, "em": 1.0, "cost": 0.00487, "prompt_tokens": 377, "completion_tokens": 22, "seconds": 1.44}
+{"set": "musique", "id": "4hop1__37608_32392_823060_610794", "first": "Lexington County", "f1": 0.5, "em": 0.0, "cost": 0.00478, "prompt_tokens": 298, "completion_tokens": 36, "seconds": 2.61}
+{"set": "musique", "id": "4hop1__846600_153080_159767_81096", "first": "Scott Dixon", "f1": 0.0, "em": 0.0, "cost": 0.00889, "prompt_tokens": 404, "completion_tokens": 97, "seconds": 4.8}
+{"set": "musique", "id": "4hop3__323121_88460_30152_20999", "first": "By force.", "f1": 0.0, "em": 0.0, "cost": 0.0133, "prompt_tokens": 510, "completion_tokens": 164, "seconds": 7.3}
+{"set": "musique", "id": "4hop1__310029_153080_159767_81096", "first": "Scott Dixon", "f1": 0.0, "em": 0.0, "cost": 0.00678, "prompt_tokens": 313, "completion_tokens": 73, "seconds": 4.33}
+{"set": "musique", "id": "4hop1__161605_32392_823060_610794", "first": "Lexington County", "f1": 0.5, "em": 0.0, "cost": 0.00595, "prompt_tokens": 310, "completion_tokens": 57, "seconds": 4.72}
+{"set": "musique", "id": "4hop2__161602_474028_88460_21034", "first": "2004", "f1": 0.0, "em": 0.0, "cost": 0.01375, "prompt_tokens": 105, "completion_tokens": 254, "seconds": 8.94}
+{"set": "musique", "id": "4hop3__387712_132409_223216_35031", "first": "Third-largest", "f1": 1.0, "em": 1.0, "cost": 0.00407, "prompt_tokens": 377, "completion_tokens": 6, "seconds": 0.96}
+{"set": "musique", "id": "4hop3__193820_466199_695123_72134", "first": "1839", "f1": 1.0, "em": 1.0, "cost": 0.00765, "prompt_tokens": 580, "completion_tokens": 37, "seconds": 1.86}
+{"set": "musique", "id": "4hop3__322354_466199_695123_72134", "first": "1839", "f1": 1.0, "em": 1.0, "cost": 0.00773, "prompt_tokens": 568, "completion_tokens": 41, "seconds": 3.12}
+{"set": "musique", "id": "4hop1__28352_53706_795904_580996", "first": "Oak Lawn, Illinois", "f1": 0.0, "em": 0.0, "cost": 0.00286, "prompt_tokens": 116, "completion_tokens": 34, "seconds": 3.04}
+{"set": "musique", "id": "4hop3__827497_354093_254885_76356", "first": "Ferdinand de Lesseps", "f1": 1.0, "em": 1.0, "cost": 0.00405, "prompt_tokens": 350, "completion_tokens": 11, "seconds": 1.34}
+{"set": "musique", "id": "4hop1__131113_59747_211319_557671", "first": "Cobb County", "f1": 0.4, "em": 0.0, "cost": 0.0069, "prompt_tokens": 220, "completion_tokens": 94, "seconds": 4.63}
+{"set": "musique", "id": "4hop1__842143_153080_33897_81096", "first": "Scott Dixon", "f1": 0.0, "em": 0.0, "cost": 0.01348, "prompt_tokens": 648, "completion_tokens": 140, "seconds": 7.05}
+{"set": "musique", "id": "4hop3__312119_132409_223216_35031", "first": "Third-largest.", "f1": 1.0, "em": 1.0, "cost": 0.00646, "prompt_tokens": 541, "completion_tokens": 21, "seconds": 1.63}
+{"set": "musique", "id": "4hop1__61681_53706_795904_580996", "first": "Daly City", "f1": 0.0, "em": 0.0, "cost": 0.00336, "prompt_tokens": 236, "completion_tokens": 20, "seconds": 2.2}
+{"set": "musique", "id": "4hop1__39871_314549_131976_44528", "first": "The Florida Straits between the U.S. and Cuba", "f1": 0.5, "em": 0.0, "cost": 0.00655, "prompt_tokens": 580, "completion_tokens": 15, "seconds": 1.12}
+{"set": "musique", "id": "4hop1__320457_508773_85832_745702", "first": "Sebastian Cabot", "f1": 1.0, "em": 1.0, "cost": 0.00374, "prompt_tokens": 334, "completion_tokens": 8, "seconds": 1.38}
+{"set": "musique", "id": "4hop1__130480_53706_795904_580996", "first": "Daly City", "f1": 0.0, "em": 0.0, "cost": 0.00609, "prompt_tokens": 269, "completion_tokens": 68, "seconds": 2.87}
+{"set": "musique", "id": "4hop1__57467_53706_795904_580996", "first": "Daly City", "f1": 0.0, "em": 0.0, "cost": 0.00615, "prompt_tokens": 405, "completion_tokens": 42, "seconds": 3.71}
+{"set": "musique", "id": "2hop__13574_13498", "first": "5", "f1": 0.0, "em": 0.0, "cost": 0.00413, "prompt_tokens": 388, "completion_tokens": 5, "seconds": 1.05}
+{"set": "musique", "id": "2hop__81268_85407", "first": "260,897", "f1": 1.0, "em": 1.0, "cost": 0.00635, "prompt_tokens": 600, "completion_tokens": 7, "seconds": 1.15}
+{"set": "musique", "id": "2hop__29339_40482", "first": "Edmund Bellinger", "f1": 1.0, "em": 1.0, "cost": 0.00484, "prompt_tokens": 439, "completion_tokens": 9, "seconds": 1.23}
+{"set": "musique", "id": "3hop1__131820_59747_43101", "first": "October 7, 2008", "f1": 1.0, "em": 1.0, "cost": 0.00302, "prompt_tokens": 247, "completion_tokens": 11, "seconds": 1.06}
+{"set": "musique", "id": "2hop__129499_85379", "first": "February 14, 1912", "f1": 1.0, "em": 1.0, "cost": 0.00606, "prompt_tokens": 551, "completion_tokens": 11, "seconds": 1.32}
+{"set": "musique", "id": "2hop__31995_8583", "first": "The Iranic Sarmatians and the Germanic Goths.", "f1": 1.0, "em": 1.0, "cost": 0.00635, "prompt_tokens": 545, "completion_tokens": 18, "seconds": 1.35}
+{"set": "musique", "id": "2hop__32541_85460", "first": "$59,039 in 2016", "f1": 0.5, "em": 0.0, "cost": 0.00334, "prompt_tokens": 274, "completion_tokens": 12, "seconds": 1.21}
+{"set": "musique", "id": "4hop1__58323_375563_161848_28750", "first": "Canterbury University College, University of New Zealand, Christchurch.", "f1": 0.875, "em": 0.0, "cost": 0.00777, "prompt_tokens": 582, "completion_tokens": 39, "seconds": 2.27}
+{"set": "musique", "id": "3hop1__103890_10659_83548", "first": "Lech Wa\u0142\u0119sa", "f1": 1.0, "em": 1.0, "cost": 0.00543, "prompt_tokens": 498, "completion_tokens": 9, "seconds": 1.13}
+{"set": "musique", "id": "2hop__51881_20590", "first": "After 1900", "f1": 1.0, "em": 1.0, "cost": 0.00415, "prompt_tokens": 375, "completion_tokens": 8, "seconds": 1.61}
+{"set": "musique", "id": "4hop3__279362_88460_30152_20999", "first": "By force.", "f1": 0.0, "em": 0.0, "cost": 0.02324, "prompt_tokens": 459, "completion_tokens": 373, "seconds": 11.49}
+{"set": "musique", "id": "3hop2__11282_57233_56883", "first": "1964", "f1": 1.0, "em": 1.0, "cost": 0.00563, "prompt_tokens": 458, "completion_tokens": 21, "seconds": 1.57}
+{"set": "musique", "id": "3hop2__20335_8533_9331", "first": "March Constitution of Poland in 1921", "f1": 0.8, "em": 0.0, "cost": 0.0096, "prompt_tokens": 820, "completion_tokens": 28, "seconds": 2.09}
+{"set": "musique", "id": "2hop__68981_39234", "first": "Hephthalite Empire", "f1": 1.0, "em": 1.0, "cost": 0.00717, "prompt_tokens": 332, "completion_tokens": 77, "seconds": 3.26}
+{"set": "musique", "id": "3hop2__57233_106716_56883", "first": "1964", "f1": 1.0, "em": 1.0, "cost": 0.00322, "prompt_tokens": 292, "completion_tokens": 6, "seconds": 1.71}
+{"set": "musique", "id": "3hop2__104979_23308_28343", "first": "15 February 1989", "f1": 0.8, "em": 0.0, "cost": 0.00537, "prompt_tokens": 402, "completion_tokens": 27, "seconds": 2.29}
+{"set": "musique", "id": "3hop2__57233_11282_56883", "first": "1964", "f1": 1.0, "em": 1.0, "cost": 0.00415, "prompt_tokens": 245, "completion_tokens": 34, "seconds": 2.55}
+{"set": "musique", "id": "3hop2__103889_30152_20999", "first": "They were defeated by the Toungoo dynasty in 1613.", "f1": 0.3076923076923077, "em": 0.0, "cost": 0.00702, "prompt_tokens": 452, "completion_tokens": 50, "seconds": 2.99}
+{"set": "musique", "id": "3hop2__101809_30152_20999", "first": "By Anaukpetlun\u2019s capture of Syriam in 1613.", "f1": 0.0, "em": 0.0, "cost": 0.01518, "prompt_tokens": 373, "completion_tokens": 229, "seconds": 7.69}

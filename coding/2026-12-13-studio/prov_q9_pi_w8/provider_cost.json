@@ -1,0 +1,20 @@
+[
+ {
+  "run": "prov_q9_pi_w8",
+  "model": "qwen/qwen3.5-9b",
+  "tasks": 102,
+  "scored": 102,
+  "solved": 8,
+  "awaiting_judge": 45,
+  "provider_dollars": 1.6945,
+  "per_task": 0.01661,
+  "per_solved": 0.2118,
+  "cpu_dollars": 0.172,
+  "mean_prompt_tokens": 208298,
+  "mean_completion_tokens": 8050,
+  "mean_seconds": 151.8,
+  "oneshot_accepted": 0,
+  "astra_ratio_per_task": 5.5,
+  "astra_ratio_per_solved": 1.1
+ }
+]

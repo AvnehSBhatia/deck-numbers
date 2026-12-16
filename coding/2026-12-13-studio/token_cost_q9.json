@@ -1,0 +1,58 @@
+{
+ "prices": {
+  "date": "2026-12-14",
+  "model": "qwen/qwen3.5-9b",
+  "source": "https://openrouter.ai/api/v1/models/qwen/qwen3.5-9b/endpoints (list prices, dollars per million tokens)",
+  "note": "primeintellect/bf16 served both 14 Dec arms; primeintellect/flex is the cheapest host for this model but has no tool calls, which OpenHands needs",
+  "hosts": {
+   "primeintellect/bf16": {
+    "input": 0.08,
+    "output": 0.117,
+    "cache_read": 0.072
+   },
+   "primeintellect/flex": {
+    "input": 0.0425,
+    "output": 0.0625,
+    "cache_read": 0.0382
+   }
+  }
+ },
+ "runs": [
+  {
+   "run": "oh_q9",
+   "tasks": 102,
+   "prompt_tokens_per_task": 527703,
+   "cached_share": 0.912,
+   "completion_tokens_per_task": 7492,
+   "billed_per_task": 0.04169,
+   "at_list_price": {
+    "primeintellect/bf16": {
+     "per_task": 0.03924,
+     "per_task_no_cache": 0.04309
+    },
+    "primeintellect/flex": {
+     "per_task": 0.02083,
+     "per_task_no_cache": 0.0229
+    }
+   }
+  },
+  {
+   "run": "prov_q9_pi_w8",
+   "tasks": 102,
+   "prompt_tokens_per_task": 208298,
+   "cached_share": 0.874,
+   "completion_tokens_per_task": 8050,
+   "billed_per_task": 0.01661,
+   "at_list_price": {
+    "primeintellect/bf16": {
+     "per_task": 0.01615,
+     "per_task_no_cache": 0.01761
+    },
+    "primeintellect/flex": {
+     "per_task": 0.00857,
+     "per_task_no_cache": 0.00936
+    }
+   }
+  }
+ ]
+}

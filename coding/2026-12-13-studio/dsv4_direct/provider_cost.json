@@ -1,0 +1,20 @@
+[
+ {
+  "run": "dsv4_direct",
+  "model": "deepseek/deepseek-v4-flash",
+  "tasks": 102,
+  "scored": 102,
+  "solved": 5,
+  "awaiting_judge": 34,
+  "provider_dollars": 0.0636,
+  "per_task": 0.00062,
+  "per_solved": 0.0127,
+  "cpu_dollars": 0.028,
+  "mean_prompt_tokens": 1058,
+  "mean_completion_tokens": 3364,
+  "mean_seconds": 24.7,
+  "oneshot_accepted": 0,
+  "astra_ratio_per_task": 112.4,
+  "astra_ratio_per_solved": 14.4
+ }
+]

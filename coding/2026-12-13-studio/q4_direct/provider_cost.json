@@ -1,0 +1,20 @@
+[
+ {
+  "run": "q4_direct",
+  "model": "qwen/qwen4-35b-a3b",
+  "tasks": 102,
+  "scored": 102,
+  "solved": 3,
+  "awaiting_judge": 27,
+  "provider_dollars": 0.2856,
+  "per_task": 0.0028,
+  "per_solved": 0.0952,
+  "cpu_dollars": 0.0562,
+  "mean_prompt_tokens": 1333,
+  "mean_completion_tokens": 8491,
+  "mean_seconds": 49.6,
+  "oneshot_accepted": 0,
+  "astra_ratio_per_task": 30.1,
+  "astra_ratio_per_solved": 2.3
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {
+  "run": "luna_direct",
+  "model": "openai/gpt-6-luna",
+  "tasks": 102,
+  "scored": 102,
+  "solved": 7,
+  "awaiting_judge": 43,
+  "provider_dollars": 0.1385,
+  "per_task": 0.00136,
+  "per_solved": 0.0198,
+  "cpu_dollars": 0.0197,
+  "mean_prompt_tokens": 1032,
+  "mean_completion_tokens": 2481,
+  "mean_seconds": 17.4,
+  "oneshot_accepted": 0,
+  "astra_ratio_per_task": 65.1,
+  "astra_ratio_per_solved": 11.7
+ }
+]

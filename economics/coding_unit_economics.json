@@ -1,0 +1,108 @@
+{
+ "inputs": {
+  "a100_per_hour": 1.77,
+  "astra_per_solved": 0.264,
+  "astra_solved": 39,
+  "tasks": 102,
+  "astra_bill_derived": 10.3,
+  "astra_per_task": 0.1009,
+  "q35_solved": 28,
+  "q35_in_flight": 32,
+  "q35_task_seconds_mean": 412.9,
+  "q35_kv_used_mean_pct": 8.55,
+  "q35_running_mean": 8.06,
+  "q35_whole_card_billed_per_solved": 0.062
+ },
+ "q35": {
+  "steady_cost_per_task": 0.00634,
+  "steady_tasks_per_card_hour": 279.0,
+  "steady_cost_per_solved": 0.0231,
+  "steady_vs_astra_per_solved": 11.4,
+  "billed_cost_per_task": 0.017,
+  "test_effective_load": 0.37
+ },
+ "pricing": {
+  "1/10": {
+   "price_per_task": 0.0101,
+   "break_even_load": 0.63,
+   "margin_at_full_load": 0.37,
+   "revenue_per_a100_year_at_30pct": 7401,
+   "gross_margin_at_30pct": -1.1,
+   "a100s_for_30M_ARR_at_30pct": 4053,
+   "revenue_per_a100_year_at_60pct": 14802,
+   "gross_margin_at_60pct": -0.05,
+   "a100s_for_30M_ARR_at_60pct": 2027,
+   "revenue_per_a100_year_at_80pct": 19736,
+   "gross_margin_at_80pct": 0.21,
+   "a100s_for_30M_ARR_at_80pct": 1520,
+   "revenue_per_a100_year_at_100pct": 24670,
+   "gross_margin_at_100pct": 0.37,
+   "a100s_for_30M_ARR_at_100pct": 1216
+  },
+  "1/5": {
+   "price_per_task": 0.0202,
+   "break_even_load": 0.31,
+   "margin_at_full_load": 0.69,
+   "revenue_per_a100_year_at_30pct": 14802,
+   "gross_margin_at_30pct": -0.05,
+   "a100s_for_30M_ARR_at_30pct": 2027,
+   "revenue_per_a100_year_at_60pct": 29604,
+   "gross_margin_at_60pct": 0.48,
+   "a100s_for_30M_ARR_at_60pct": 1013,
+   "revenue_per_a100_year_at_80pct": 39472,
+   "gross_margin_at_80pct": 0.61,
+   "a100s_for_30M_ARR_at_80pct": 760,
+   "revenue_per_a100_year_at_100pct": 49340,
+   "gross_margin_at_100pct": 0.69,
+   "a100s_for_30M_ARR_at_100pct": 608
+  }
+ },
+ "card_cost_per_year": 15505,
+ "untested_64_in_flight_break_even_load_at_1_10": 0.31,
+ "research_our9b": {
+  "cost_per_question": 1.82e-05,
+  "break_even_load": 0.042
+ },
+ "research_q35": {
+  "cost_per_question": 1.18e-05,
+  "break_even_load": 0.027
+ },
+ "paired": {
+  "qwen35_35b_a3b_harness_v3 vs qwen35_9b_harness_v3": {
+   "only_first": 11,
+   "only_second": 7,
+   "both": 17,
+   "p_two_sided": 0.4807
+  },
+  "qwen35_9b_harness_v3 vs qwen35_9b_harness_v2": {
+   "only_first": 7,
+   "only_second": 7,
+   "both": 17,
+   "p_two_sided": 1
+  },
+  "qwen35_9b_harness_v2 vs qwen35_9b_direct": {
+   "only_first": 20,
+   "only_second": 2,
+   "both": 4,
+   "p_two_sided": 0.0001
+  },
+  "qwen35_9b_harness_v3 vs our9b_harness_v3": {
+   "only_first": 15,
+   "only_second": 2,
+   "both": 9,
+   "p_two_sided": 0.0023
+  },
+  "astra_direct vs qwen35_35b_a3b_harness_v3": {
+   "only_first": 22,
+   "only_second": 11,
+   "both": 17,
+   "p_two_sided": 0.0801
+  }
+ },
+ "notes": [
+  "astra_direct = sab/run_api.py, one message per task, no self-debug, no knowledge (SAB direct mode).",
+  "steady state assumes a queue keeps 32 tasks in flight; task time is the mean of the 82 tasks after the 03:44 restart. Not a sustained-load test.",
+  "billed = whole A100 for the test wall time, including the tail and restart.",
+  "price per task is relative to Astra direct per task (one-shot); Astra in an agent harness would cost more per task (not measured)."
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "date": "2026-12-14",
+ "model": "qwen/qwen3.5-9b",
+ "source": "https://openrouter.ai/api/v1/models/qwen/qwen3.5-9b/endpoints (list prices, dollars per million tokens)",
+ "note": "primeintellect/bf16 served both 14 Dec arms; primeintellect/flex is the cheapest host for this model but has no tool calls, which OpenHands needs",
+ "hosts": {
+  "primeintellect/bf16": {"input": 0.08, "output": 0.117, "cache_read": 0.072},
+  "primeintellect/flex": {"input": 0.0425, "output": 0.0625, "cache_read": 0.0382}
+ }
+}

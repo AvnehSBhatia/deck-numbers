@@ -1,0 +1,11 @@
+{
+ "model": "our-9b",
+ "think": false,
+ "conc": 64,
+ "n": 2000,
+ "wall_seconds": 45.6,
+ "questions_per_hour": 157911,
+ "prompt_tokens": 686781,
+ "completion_tokens": 10704,
+ "gpu": "NVIDIA A100-SXM4-80GB"
+}

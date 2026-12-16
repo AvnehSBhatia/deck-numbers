@@ -1,0 +1,20 @@
+[
+ {
+  "run": "oh_q9",
+  "model": "qwen/qwen3.5-9b",
+  "tasks": 102,
+  "scored": 102,
+  "solved": 4,
+  "awaiting_judge": 40,
+  "provider_dollars": 4.2521,
+  "per_task": 0.04169,
+  "per_solved": 1.063,
+  "cpu_dollars": 0.1727,
+  "mean_prompt_tokens": 527703,
+  "mean_completion_tokens": 7492,
+  "mean_seconds": 152.4,
+  "oneshot_accepted": 0,
+  "astra_ratio_per_task": 2.3,
+  "astra_ratio_per_solved": 0.2
+ }
+]

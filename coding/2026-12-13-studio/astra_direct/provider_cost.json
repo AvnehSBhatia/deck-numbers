@@ -1,0 +1,20 @@
+[
+ {
+  "run": "astra_direct",
+  "model": "openai/gpt-6-astra",
+  "tasks": 102,
+  "scored": 102,
+  "solved": 12,
+  "awaiting_judge": 52,
+  "provider_dollars": 10.3009,
+  "per_task": 0.10099,
+  "per_solved": 0.8584,
+  "cpu_dollars": 0.0297,
+  "mean_prompt_tokens": 1032,
+  "mean_completion_tokens": 1786,
+  "mean_seconds": 26.2,
+  "oneshot_accepted": 0,
+  "astra_ratio_per_task": 1.0,
+  "astra_ratio_per_solved": 0.3
+ }
+]
